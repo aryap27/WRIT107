@@ -44,7 +44,6 @@ Bicycle theft is a persistent concern within the transportation setting, where t
 
 Student experiences further illustrate the extent of this issue. A survey conducted for this proposal recorded 43 responses, of which 12 respondents reported experiencing bicycle theft or tampering at UCSB or in IV. These incidents involved the theft of entire bicycles and individual components and occurred across campus residence hall racks, popular campus parking facilities, public racks, and private residential properties. Although the survey's limited sample prevents generalizing the prevalence of bicycle theft across the broader student population, its responses provide insight into the consequences of theft for individual transportation and demonstrate the direct relevance of bicycle theft to surveyed students and the range of environments in which it occurs.
 
-![UCSB and Isla Vista student bicycle theft prevalence and incident hotspot locations](/img/fig1-theft-and-locations.png)
 
 <p><strong>Figure 1.</strong> Bicycle theft and tampering prevalence among surveyed UCSB students (n = 41 valid responses) and reported incident locations among affected students (n = 12, multi-select). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
