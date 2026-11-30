@@ -152,8 +152,6 @@ The bicycle fleet could be established through a combination of university purch
 
 All bicycles entering the fleet would require standardized inspection and refurbishment to ensure safety and functionality. Repairs, replacement components, secure locking equipment, and routine maintenance would need to be incorporated into program operations. The use of refurbished bicycles could reduce acquisition costs, although overall financial feasibility would depend on the condition of recovered bicycles and the resources required to maintain them.
 
-Survey results reinforce the value of this checkout model, especially among students who do not currently own a personal bicycle. Across 42 analyzed responses, 38.1% (16 of 42) rated themselves likely or very likely (4–5 on a 5-point scale) to use a university-operated short-term bike checkout system tied to their PERM/BARC account. When segmented by current bike ownership, **50.0% of students without a personal bicycle (10 of 20; mean 3.10/5.0)** expressed strong likelihood of using the program, compared to 23.8% of current bike owners (5 of 21; mean 2.48/5.0).
-
 
 
 
