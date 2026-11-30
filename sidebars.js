@@ -117,7 +117,7 @@ const sidebars = {
       label: '5.0 Conclusion',
       href: `${PAPER}#conclusion`,
     },
-    {
+        {
       type: 'category',
       label: '6.0 Appendix',
       collapsible: true,
@@ -128,6 +128,8 @@ const sidebars = {
           label: '6.1 Survey Methodology',
           href: `${PAPER}#methodology`,
         },
+      ],
+    },
     {
       type: 'link',
       label: 'References',
