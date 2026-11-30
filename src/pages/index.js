@@ -33,7 +33,7 @@ const explorerTabs = [
     id: 'rental',
     tabLabel: '02. Rental Program',
     title: 'University-Operated Short-Term Bike Checkout',
-    subtitle: 'Section 4.2–4.5 • PERM/BARC Integrated Fleet',
+    subtitle: 'Section 4.2–4.5 • PERM/BARC Integrated Rental Fleet',
     summary:
       'Modeled on the University of Arizona CAT Wheels program while avoiding HOPR’s private-sponsorship collapse, a UCSB-owned fleet gives students immediate, zero-upfront emergency and short-term mobility.',
     points: [
@@ -63,7 +63,7 @@ const explorerTabs = [
     id: 'surveillance',
     tabLabel: '04. Surveillance',
     title: 'Privacy-Governed Bike Rack Surveillance',
-    subtitle: 'Section 4.7 • 6–12 Month Targeted Rollout',
+    subtitle: 'Section 4.7',
     summary:
       'Two-thirds of surveyed students (66.7%, mean 3.86/5.0) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy rules.',
     points: [
@@ -232,17 +232,6 @@ export default function Home() {
                 </div>
               </Link>
             ))}
-          </div>
-        </section>
-
-        {/* BOTTOM CALLOUT BANNER */}
-        <section className={styles.ctaBanner}>
-          <div>
-            <h2 className={styles.ctaTitle}>Ready to review the full implementation roadmap?</h2>
-            <p className={styles.ctaText}>
-              Read the complete white paper with collapsible section navigation,
-              four survey charts, summary tables, and IEEE-formatted references.
-            </p>
           </div>
         </section>
       </main>
