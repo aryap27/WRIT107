@@ -156,9 +156,6 @@ All bicycles entering the fleet would require standardized inspection and refurb
 
 Survey results reinforce the value of this checkout model, especially among students who do not currently own a personal bicycle. Across 42 analyzed responses, 38.1% (16 of 42) rated themselves likely or very likely (4–5 on a 5-point scale) to use a university-operated short-term bike checkout system tied to their PERM/BARC account. When segmented by current bike ownership, **50.0% of students without a personal bicycle (10 of 20; mean 3.10/5.0)** expressed strong likelihood of using the program, compared to 23.8% of current bike owners (5 of 21; mean 2.48/5.0).
 
-![Likelihood of using a university short-term bike checkout system segmented by personal bike ownership](/img/fig4-rental-interest.png)
-
-<p><strong>Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle (n = 20), current personal bike owners (n = 21), and all respondents (n = 42). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 
 
