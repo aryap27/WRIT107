@@ -1,104 +1,198 @@
 ---
-id: zombie
-title: Zombie White Paper
+id: whitepaper
+title: Strengthening Campus Micromobility at UCSB
 hide_title: true
 hide_table_of_contents: true
-description: "A white paper urging local government to prepare Isla Vista for a zombie outbreak, with a four-step plan, a cost analysis, and student survey results."
+description: "A white paper examining bicycle theft, parking security limitations, and temporary transportation barriers at UC Santa Barbara and Isla Vista, proposing a university-supported short-term bicycle rental program and modernized parking infrastructure."
 ---
 
-# Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+# Strengthening Campus Micromobility: Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara
 
 <div className="byline">
-  <span>**Kenneth Smith**<br/>UC Santa Barbara</span>
-  <span>**J. M. Forester**<br/>Zombie Biology Institute</span>
-  <span>**Jim McHiggleteeth**<br/>Zombie Biology Institute</span>
+<span><strong>Arya Pathak</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Kaelyn Macaraeg</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Nolan Suarez</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Alana Akbas</strong><br/>IV Solutions, UC Santa Barbara</span>
 </div>
 
-## 1. Executive Summary {#executive}
+## 1.0 Abstract {#abstract}
 
-The future of Isla Vista is bleak. Rent prices are astronomically high, often forcing multiple people into a single apartment. The parking can only be described as abysmal, with visitors often needing to circle multiple times to find a spot. Erosion is eating away at the cliffs, raising questions about the need for a coastal retreat. Most important, though, is our lack of preparation for the zombie apocalypse. If the undead were to pour onto our streets, we would be left defenseless.
+Bicycle transportation constitutes a fundamental component of campus mobility at the University of California, Santa Barbara (UCSB), where a significant portion of students rely on bicycles to navigate between academic buildings, residential facilities, and places of employment. However, persistent bicycle theft, limitations in existing security, and financial barriers associated with bicycle ownership compromise the accessibility and reliability of campus transportation. These challenges are particularly consequential for students who depend on bicycles as their primary means of transportation and lack access to readily available alternatives.
 
-The Isla Vista Community Services District[^ivcsd] must immediately draft a formal zombie response plan. This white paper will address some issues that should be taken into consideration. We review the leading scientific explanation for zombie infection, propose four measures to protect Isla Vista, estimate what those measures will cost, and report the results of a survey showing the lack of preparation of local students.
+Addressing these limitations requires an institutional approach that considers the effectiveness of both preventive measures and the accessibility of affordable transportation alternatives. This report examines the prevalence of bicycle theft at UCSB and Isla Vista (IV), its implications for student transportation and financial accessibility, and the limitations of existing security measures and bicycle-sharing initiatives. It proposes an integrated framework consisting of a university-supported, short-term bicycle checkout program, improvements to bicycle parking infrastructure, and targeted surveillance in high-risk locations. Through institutional investment as well as evidence-based implementation and evaluation, these initiatives aim to mitigate disruptions in transportation, strengthen bicycle security, and improve the reliability of transportation at UCSB.
 
-![A picture of a zombie with its arms wrapped around a tree](/img/zombie.jpg)
+:::info[Key Findings from Our UCSB Student Survey]
+- **29.3%** of valid respondents (12 of 41) have experienced bicycle theft or tampering at UCSB or in Isla Vista, with **10 losing an entire bicycle**.
+- **66.7%** of respondents (28 of 42; mean 3.86/5.0) support installing visible surveillance cameras overlooking major campus bike racks.
+- **50.0%** of respondents who do not currently own a personal bicycle (10 of 20) report they are likely or very likely to use a university-operated short-term bike checkout system.
 
-## 2. Two Quotes about Zombie Physiology {#twoquotes}
-
-Two esteemed biologists have made the following observations about the existence of zombies:
-
-> "We know that they are here and live among us. That has been conclusively proven. The only question is when they are coming for us." — E. O. Wilson
-
-and
-
-> "The only people who don't believe in zombies are those ignorant of the science." — Richard Dawkins
-
-While many theories exist about the exact mechanism behind zombie infections, the most prominent one was made famous in the video game and television series *The Last of Us*. Essentially, a mutated strain of Ophiocordyceps — a real-world "zombie ant" fungus [1] — evolved to survive human body temperature and infect the brain, turning its living host into a hyper-aggressive puppet whose sole drive is to spread the fungus to others through chewing into their flesh.[^fungus]
-
-## 3. A Four-Step Plan {#foursteps}
-
-We want to suggest a four-step plan for the Isla Vista Community Services District:
-
-1. **Build City Walls** - Construct a 12-foot-thick city wall around Isla Vista's perimeter, which will create a defensible space to hold back the zombies.
-2. **Buy Small Munitions** - Purchase small munitions to properly arm our residents.
-3. **Biological Research** - Increase funding for biological research at UCSB to cure zombie infections.
-4. **Store Food Supplies** - Buy non-perishable food supplies in case residents are stranded for several months.
-
-These measures should increase our ability to withstand the incoming hordes.
-
-## 4. Cost Analysis {#costs}
-
-Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
-
-| Measure | Items | Cost |
-| :---- | :---- | :---- |
-| Measure 1 | City Walls | $1.75 billion |
-| Measure 2 | Munitions | $50 million |
-| Measure 3 | Research | $25 million |
-| Measure 4 | Food Supplies | $34 million |
-| **Total** | | **$1.859 billion** |
-
-<p><strong>Table 1.</strong> Economic analysis.</p>
-
-:::warning[How to pay for measures]
-We recognize the cost of these measures is quite large. We therefore suggest a 2.5% wealth tax on Oprah, who lives in nearby Montecito.
 :::
 
-## 5. Survey {#survey}
+## 2.0 Introduction: Overview and Context {#introduction}
 
-We distributed a survey among 173 college students. What we found was quite disturbing:
+Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [1], [13].
 
-<iframe
-  title="I would shoot my fellow students in the leg to buy myself time when being chased by zombies."
-  aria-label="Grouped column chart"
-  src="https://datawrapper.dwcdn.net/1495F/"
-  height="476"
-  style={{ width: '100%', border: 'none' }}
-></iframe>
+The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depends not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
 
-Many respondents were unwilling to slow down a fellow student, even to save their own lives. This kind of loyalty is admirable in ordinary times, but in an outbreak it could doom everyone. A full description of the survey appears in Appendix A.
+Despite decades of investment in bicycle infrastructure, bicycle theft remains a persistent concern within the UCSB community. The same *Daily Nexus* article reports that 659 bicycle thefts occurred during the 1963–64 academic year, demonstrating the longstanding challenge of theft that exists at the university [1]. The continued prevalence of theft raises questions regarding the adequacy of existing preventive measures and the university's capacity to maintain reliable transportation access. Addressing these concerns requires consideration of both the physical security of bicycles and the financial and logistical barriers students encounter when their transportation becomes unavailable.
 
-We need to grow much more comfortable sacrificing our fellow humans if we are to survive.
+## 3.0 Problem: Bicycle Security & Access to Temporary Transportation {#problem}
 
-## 6. Call to Action {#calltoaction}
+### 3.1 The Extent of Bicycle Theft and Use at UCSB {#theft-extent}
 
-We hope that this information inspires immediate action among Isla Vista residents. We can't wait for the zombies to arrive before we act. Mathematical models of an outbreak suggest that only quick, aggressive action can prevent the collapse of society once zombies appear [2]. Every month of delay makes the walls more expensive and the hordes harder to stop. We urge the district's Board of Directors to adopt the four-step plan before the end of the year.
+Bicycle theft is a persistent concern within the transportation setting, where the high concentration of bicycles throughout campus and Isla Vista creates substantial demand for secure parking as well as opportunities for compromising the reliability of campus transportation. However, the availability of designated bicycle racks does not necessarily ensure adequate protection against theft. According to the [Santa Barbara County Crime Statistics](https://www.gnsguard.com/santa-barbara-county-crime-statistics/) [2], the UCSB Police Department recorded 167 reported bicycle thefts out of 239 larceny offenses in 2025, representing approximately 70% of the total larceny offenses during this period. The disproportionate representation of bicycle theft within larceny statistics demonstrates the significance of bicycle security as an institutional concern.
 
----
+Student experiences further illustrate the extent of this issue. A survey conducted for this proposal recorded 43 responses, of which 12 respondents reported experiencing bicycle theft or tampering at UCSB or in IV. These incidents involved the theft of entire bicycles and individual components and occurred across campus residence hall racks, popular campus parking facilities, public racks, and private residential properties. Although the survey's limited sample prevents generalizing the prevalence of bicycle theft across the broader student population, its responses provide insight into the consequences of theft for individual transportation and demonstrate the direct relevance of bicycle theft to surveyed students and the range of environments in which it occurs.
 
-### Appendix A. Survey Methodology {#appendix-a}
+![UCSB and Isla Vista student bicycle theft prevalence and incident hotspot locations](/img/fig1-theft-and-locations.png)
 
-The survey was conducted using the ZAS (Zombie Apocalypse Survey), a widely-used national scale devised by Kenneth Smith. The ZAS asks respondents to rate their agreement with a series of statements about zombie survival on a five-point scale, from "strongly disagree" to "strongly agree." We recruited 173 undergraduate students on and around the UCSB campus, and all responses were anonymous.
+<p><strong>Figure 1.</strong> Bicycle theft and tampering prevalence among surveyed UCSB students (n = 41 valid responses) and reported incident locations among affected students (n = 12, multi-select). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
-### References {#references}
+The significance of these incidents extends beyond immediate loss of personal property and is further amplified by UCSB's reliance on bicycles today. According to [UCSB's 2026 commuter mode split](https://www.sustainability.ucsb.edu/about-us/plans-reports) [3], approximately 37% of undergraduate students identify biking as their primary mode of transportation, representing an 18% decrease from 2016. The decline in bicycle use has coincided with an increased reliance on walking and public transit, potentially reflecting broader transportation challenges, including concerns regarding bicycle security and existing infrastructure. Nevertheless, a substantial portion of UCSB's undergraduate population remains dependent on bicycles.
+
+### 3.2 Effects on Student Mental and Emotional Well-Being {#mental-health}
+
+The consequences of bicycle theft and transportation disruptions introduce additional stress and uncertainty into established routines, particularly when the loss of a bicycle necessitates the inconvenience of arranging alternative transportation, unexpected expenditures, or adjustments to academic and personal responsibilities. These disruptions may be particularly consequential for students with limited financial resources or scheduling flexibility, whose ability to accommodate additional travel demands may be restricted.
+
+Research has established associations between transportation and mental health outcomes. In a systematic review published in [*Travel Behaviour and Society*](https://www.sciencedirect.com/science/article/pii/S2214367X22000151?via%3Dihub), Jiakun Liu, Dick Ettema, and Marco Helbich examined 45 studies investigating relationships between commuting, subjective well-being, and mental health [4]. Their findings indicated that commuting characteristics and experiences, including duration of travel and mode of transportation, were associated with various aspects of an individual's overall psychological well-being [4]. Although the review did not specifically examine bicycle theft, it establishes the broader significance of transportation experiences to individual well-being.
+
+For students who rely on bicycles to travel between campus and Isla Vista, bicycle theft may similarly disrupt established routines and introduce uncertainty into everyday transportation. Limited access to alternatives may require students to allocate additional time to commuting, reconsider schedules, or depend on transportation options that are less convenient or affordable. These disruptions may be particularly difficult for students with limited flexibility in their commitments.
+
+Furthermore, recurring concerns regarding bicycle security may affect students' perception of safety when leaving their belongings unattended. The uncertainty surrounding whether a bicycle will remain secure throughout the academic day may contribute to ongoing stress, particularly in locations where theft is perceived to occur more frequently, affecting the reliability and predictability of everyday campus life.
+
+### 3.3 Financial Barriers and Limited Access to Temporary Transportation {#financial-barriers}
+
+Reliable transportation is an important component of maintaining consistent participation in academic and campus activities. However, commuting expenses may create additional financial pressures for students balancing transportation costs with tuition, housing, and other necessities. According to Anthony Schuette's [Transportation as a Barrier to Higher Education](https://files.eric.ed.gov/fulltext/ED638075.pdf), transportation costs accounted for nearly 20% of the total cost of college attendance for commuting students during the 2020–2021 academic year [5]. Similarly, the Fall 2022 Student Financial Wellness Survey, encompassing over 36,000 respondents, found that 26% of students reported occasionally missing classes as a result of unreliable transportation, reinforcing the relationship between transportation accessibility and students' ability to maintain consistent academic participation and overall access to higher education [5].
+
+Although bicycles generally provide a comparatively economical and less expensive alternative to motorized transportation, maintaining reliable bicycle access requires continued financial investment:
+
+**Financial Barriers to Bicycle Ownership**
+
+- Initial purchase or replacement of a bicycle
+- Routine maintenance and mechanical repairs
+- Replacement of stolen or defective components
+- Secure locking equipment
+- Additional accessories
+- Alternative transportation during periods of bicycle inaccessibility
+
+These expenses become particularly burdensome when bicycles are stolen or damaged unexpectedly, requiring students to finance repairs or replacement costs while arranging alternative transportation and managing existing educational and living expenses.
+
+For students with limited financial resources, the inability to immediately repair or replace a damaged or stolen bicycle may result in insufficient temporary transportation. Walking may substantially increase commuting time, while scooter rentals and other transportation services may introduce high hourly costs. Although these alternatives can temporarily accommodate transportation needs, they may not provide the same affordability, convenience, or flexibility as a personal bicycle, particularly when travel distances, finances, or scheduling constraints are involved.
+
+Existing rental services may offer additional alternatives, but their availability and accessibility may not adequately accommodate students requiring unexpected transportation alternatives. The UCSB Associated Students (A.S.) Bike Shop maintains a small number of bicycle rentals, while commercial rental services in Isla Vista may involve additional fees or offer rentals only during periods of increased demand, particularly at the beginning of a quarter. However, students requiring transportation on short notice may encounter limited availability, rental costs, or restrictions associated with pickup and return arrangements.
+
+The presence of unused and abandoned bicycles throughout campus presents an additional consideration for improving accessibility to transportation and parking capacity. Bicycles that are no longer in use may occupy designated parking areas, reducing capacity in locations with higher demand. Some bicycles may also represent an underutilized resource that could supplement existing transportation options if recovered and refurbished for student use through appropriate procedures. Their potential reuse, however, would require verification of ownership, assessment of condition, and evaluation of the costs associated with repairs, maintenance, and storage.
+
+### 3.4 Limitations in Existing Bicycle Security Measures {#security-limitations}
+
+Existing bicycle security practices rely substantially on individual preventive measures, including registration, locking mechanisms, and the selection of appropriate parking locations. Although these measures contribute to theft prevention, their effectiveness depends on the quality of available equipment and the conditions under which bicycles are secured. [Bike Index's 2025 Annual Bike Theft Report](https://www.bicycleretailer.com/sites/default/files/downloads/article/2025_bike_index_annual_bike_theft_report.pdf) identifies that the security of personal bicycles depends largely on individual equipment and practices of their owners, while reinforcing that these precautions do not eliminate the risk of theft [6].
+
+<p><strong>Table 1.</strong> Summary of existing bicycle security measures and their primary limitations.</p>
+
+| Measure | Limitation |
+| :--- | :--- |
+| **Standard Cable Locks** | Vulnerable to cutting and provide limited resistance to theft. |
+| **Bicycle Registration** | Supports identification but does not directly prevent theft. |
+| **Conventional Bicycle Racks** | Rack design and placement can limit secure attachment of bicycle frames and wheels. |
+| **Individual Security Equipment** | Places much of the preventive responsibility and associated costs on bicycle owners. |
+| **Incident Reporting** | Provides documentation after theft but does not directly prevent future incidents. |
+
+Students frequently rely on standard cable locks because of their affordability and convenience. However, cable locks often remain vulnerable to cutting and provide limited protection against theft. More secure locking equipment, such as a U-lock used to supplement cable locks, may improve bicycle security but introduces additional expenses that not all students may be able to afford. The effectiveness of bicycle security also depends on the design and placement of existing parking infrastructure. Although UCSB provides extensive designated bicycle parking, the availability of racks alone does not ensure adequate protection and effective securing of bicycles. Racks that do not adequately accommodate both the bicycle frame and wheels may restrict secure locking practices, while overcrowded parking areas reduce available spaces and complicate bicycle storage.
+
+Reliance on individual preventive measures consequently places much of the responsibility for theft prevention on students without addressing the physical conditions that enable theft to occur. Similarly, reactive measures, such as filing reports following an incident [12], are limited in their ability to prevent subsequent incidents of theft.
+
+### 3.5 Underreporting and Limitations in Existing Security Data {#underreporting}
+
+Official crime statistics provide an important measure of reported bicycle theft, but they may not fully capture the frequency of incidents experienced by students. A survey referenced in [Bike Index's 2025 Annual Bike Theft Report](https://www.bicycleretailer.com/sites/default/files/downloads/article/2025_bike_index_annual_bike_theft_report.pdf), conducted in collaboration with UCSB and SPAR Labs, found that only 37% of surveyed bicycle theft victims reported their incidents to the police [6], [7]. Although this figure does not represent UCSB students exclusively, it illustrates a broader discrepancy between experienced and formally documented theft that may limit the accuracy of recorded bicycle theft incidents on campus.
+
+Student responses collected for this proposal survey similarly identified further insight into the factors that discourage students from reporting theft. Several respondents indicated limited confidence in recovery efforts by campus institutions, while others identified the time required to file reports and the perceived value of stolen property as potential barriers to reporting. Other responses suggested that incidents were sometimes left undocumented because they anticipated limited investigative results or considered the reporting process disproportionate to the value of the stolen item. Some also characterized bicycle theft as a recurring or normalized occurrence within the student community.
+
+Underreporting limits the availability of comprehensive institutional data regarding the frequency, location, and circumstances of bicycle theft and hence limits the university's ability to identify patterns in theft and identify locations where additional security measures may be necessary. Student responses to theft, taken in place of filing police reports—such as avoiding certain parking locations—may reduce individual exposure to theft, but simultaneously create additional inconvenience for students and result in overcrowding in specific locations. A comprehensive assessment of bicycle theft should therefore consider both official statistics and student experiences to supplement one another. Improving reporting accessibility and confidence in the reporting process would provide the university with a more accurate understanding of recurring incidents and support the development of more targeted preventive measures.
+
+### 3.6 Survey Methodology and Limitations {#survey-methodology}
+
+A survey was conducted between October 22nd and November 3rd, 2026, to examine student experiences with bicycle transportation, bicycle security, and access to temporary transportation. The 43 responses addressed bicycle usage, residential location, previous experiences with theft or tampering, perceptions of existing security measures, and preferences regarding potential institutional interventions. Respondents were also asked to evaluate the implementation of surveillance cameras, bicycle parking improvements, and a university-operated bicycle rental program.
+
+The survey incorporated closed-ended and open-ended questions to obtain quantitative responses and individual student perspectives. The findings provide supplementary insight into the challenges identified throughout this proposal. However, the limited sample size and the voluntary participation of respondents restrict the ability to generalize the results of the survey to the broader UCSB student population. Additionally, responses concerning proposed interventions reflect individual perceptions and preferences rather than demonstrated effectiveness, anticipated participation, or operational feasibility.
+
+Accordingly, the survey is used to identify student concerns, inform potential intervention priorities, and establish preliminary evidence on areas that necessitate further improvement. Further evaluation through a university-supported pilot program would be necessary to determine actual demand, costs for implementation, and operation of the program.
+
+## 4.0 Proposal to Improve Security and Expand University-Based Resources {#proposal}
+
+### 4.1 Overview of Proposed Improvements {#proposal-overview}
+
+Addressing systemic theft, vulnerabilities in security, and access to transportation at UCSB requires an institutional framework that integrates preventive measures with the provision of temporary transportation. The proposed initiative consists of two complementary and mutually beneficial components designed to address the limitations identified in Section 3.0: the establishment of a university-supported short-term bicycle checkout program and the modernization of bicycle parking infrastructure through targeted improvements and supplementary surveillance.
+
+<p><strong>Table 2.</strong> Overview of the proposed two-pillar institutional framework.</p>
+
+| Component | Proposed Intervention | Primary Objective |
+| :--- | :--- | :--- |
+| **Temporary Transportation Access** | University-supported, short-term bicycle rental program using purchased, donated, and eligible recovered bicycles. | Provide students with an easily accessible and affordable method of transportation when personal bicycles become inaccessible. |
+| **Bicycle Security Infrastructure** | Improved rack design and capacity, as well as targeted surveillance and lighting improvements. | Strengthen bicycle and campus security and reduce opportunities for theft. |
+
+1. **Temporary Transportation Access:** The first component would address transportation disruptions by providing students with temporary access to bicycles through a university-subsidized, short-term bicycle rental system designed to eliminate financial barriers to emergency transit, detailed in Section 3.3. By refurbishing abandoned bicycles across campus bike racks, the university can build a low-cost rental fleet while also restoring parking capacity for bikes.
+2. **Bicycle Security Infrastructure:** The second component would systematically address vulnerabilities within the existing bicycle parking infrastructure through targeted improvements to physical security and surveillance by deploying transparent, privacy-focused video surveillance in high-incidence theft areas. Modernizing rack infrastructure directly eliminates the vulnerabilities detailed in Section 3.4, while visible surveillance and digital reporting address the blind spots detailed in Section 3.5.
+
+### 4.2 Establishment of a University-Supported Short-Term Bicycle Rental Program {#rental-program}
+
+A university-supported bicycle rental program would provide students with access to temporary transportation without requiring immediate bicycle ownership or replacement following theft or mechanical failures. Unlike conventional rental services that primarily operate through commercial transactions, the proposed program would prioritize transportation accessibility and student needs through institutional support.
+
+The program would offer several flexible loan periods to accommodate different transportation needs:
+
+<p><strong>Table 3.</strong> Proposed UCSB short-term bicycle checkout loan types, intended uses, and cost structure.</p>
+
+| Loan Type | Intended Use | Proposed Cost |
+| :--- | :--- | :--- |
+| **24-Hour Emergency Loans** | Transportation following theft, impoundment, or inoperability due to mechanical failures. | Complimentary, up to 24 hours. |
+| **Short-Term, Class or Exam Loans** | Transportation between distant academic buildings or for temporary scheduling needs. | Low-cost, hourly rentals, up to 12 hours. |
+| **Extended, Multi-Day Rentals** | Temporary transportation during extended repairs or for students without personal bicycles. | Low-cost quarterly or weekly rentals, up to 2 quarters. |
+
+Emergency loans would be complimentary, immediate vehicle loans for students who do not have access to their personal bicycle and would remain accessible without upfront payment to ensure financial constraints do not impede students from obtaining access to temporary transportation. Longer, extended rental periods may accommodate students awaiting bicycle repairs or experiencing prolonged transportation disruptions. A nominal rental fee may be considered for extended use to offset operational and maintenance expenses, with pricing subject to an assessment of program costs and student accessibility. Rental policies should distinguish emergency transportation needs from prolonged or short-term use to ensure that limited availability remains responsive to immediate student transportation needs.
+
+In order to maximize student usage, program administration would be integrated with the university's existing student identification and Business Activity Report and Charging (BARC) account system to facilitate borrower verification, checkout documentation, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and SSO authentication systems via Duo Mobile could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, functioning as an accountability mechanism rather than a financial prerequisite for participation. This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
+
+The bicycle fleet could be established through a combination of university purchases, student donations, and bicycles recovered through legally authorized procedures. As mentioned in Section 3.3, abandoned bicycles may represent a potential resource for fleet development, particularly where their removal would also restore capacity within existing parking facilities. However, abandoned bicycles cannot automatically be considered available resources. The university would need to establish procedures for ownership verification, recovery, and disposition before incorporating eligible bicycles into the fleet.
+
+All bicycles entering the fleet would require standardized inspection and refurbishment to ensure safety and functionality. Repairs, replacement components, secure locking equipment, and routine maintenance would need to be incorporated into program operations. The use of refurbished bicycles could reduce acquisition costs, although overall financial feasibility would depend on the condition of recovered bicycles and the resources required to maintain them.
+
+Survey results reinforce the value of this checkout model, especially among students who do not currently own a personal bicycle. Across 42 analyzed responses, 38.1% (16 of 42) rated themselves likely or very likely (4–5 on a 5-point scale) to use a university-operated short-term bike checkout system tied to their PERM/BARC account. When segmented by current bike ownership, **50.0% of students without a personal bicycle (10 of 20; mean 3.10/5.0)** expressed strong likelihood of using the program, compared to 23.8% of current bike owners (5 of 21; mean 2.48/5.0).
+
+![Likelihood of using a university short-term bike checkout system segmented by personal bike ownership](/img/fig4-rental-interest.png)
+
+<p><strong>Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle (n = 20), current personal bike owners (n = 21), and all respondents (n = 42). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+
+
+
+## References {#references}
 
 <div>
 
-[1] D. P. Hughes, S. B. Andersen, N. L. Hywel-Jones, W. Himaman, J. Billen, and J. J. Boomsma, "Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection," *BMC Ecol.*, vol. 11, Art. no. 13, May 2011, doi: 10.1186/1472-6785-11-13.
+[1] Ortiz, "Bikes: Gauchos' Ride or Die," *The Daily Nexus*, Aug. 25, 2016. [Online]. Available: https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/
 
-[2] P. Munz, I. Hudea, J. Imad, and R. J. Smith?, "When zombies attack!: Mathematical modelling of an outbreak of zombie infection," in *Infectious Disease Modelling Research Progress*, J. M. Tchuenche and C. Chiyaka, Eds. Hauppauge, NY, USA: Nova Science, 2009, pp. 133–150.
+[2] Guardian National Security, "Santa Barbara County Crime Statistics (2026 Report)," 2026. [Online]. Available: https://www.gnsguard.com/santa-barbara-county-crime-statistics/
+
+[3] University of California, Santa Barbara Sustainability, "Plans & Reports: UCSB Commuter Mode Split," 2026. [Online]. Available: https://www.sustainability.ucsb.edu/about-us/plans-reports
+
+[4] J. Liu, D. Ettema, and M. Helbich, "Systematic review of the association between commuting, subjective wellbeing and mental health," *Travel Behaviour and Society*, vol. 28, pp. 59–74, 2022. [Online]. Available: https://www.sciencedirect.com/science/article/pii/S2214367X22000151?via%3Dihub
+
+[5] A. Schuette, "Transportation as a Barrier to Higher Education: Evidence from the 2022 Student Financial Wellness Survey," Trellis Company, ERIC Doc. ED638075, Jul. 2023. [Online]. Available: https://files.eric.ed.gov/fulltext/ED638075.pdf
+
+[6] Bike Index, *2025 Annual Bike Theft Report*, 2025. [Online]. Available: https://www.bicycleretailer.com/sites/default/files/downloads/article/2025_bike_index_annual_bike_theft_report.pdf
+
+[7] Bike Index, "2025 Bicycle Theft Stats: What You Need to Know to Protect Your Bike," 2025. [Online]. Available: https://bikeindex.org/news/2025-bicycle-theft-stats-what-you-need-to-know-to-protect-your-bike
+
+[8] University of Arizona Basic Needs Coalition, "CAT Wheels Bicycle Program," University of Arizona. [Online]. Available: https://basicneeds.arizona.edu/cat-wheels-bicycle-program
+
+[9] C. Kimmel, "Hopping Off: HOPR Bike Program Decides to Leave Campus," *The Daily Nexus*, Feb. 13, 2020. [Online]. Available: https://dailynexus.com/2020-02-13/hopping-off-hopr-bike-program-decides-to-leave-campus/
+
+[10] UC Davis Magazine, "Rack 'Em Up," University of California, Davis. [Online]. Available: https://www.ucdavis.edu/magazine/rack-em-up
+
+[11] University of British Columbia Campus and Community Planning, "Secure Bike Parking," University of British Columbia. [Online]. Available: https://planning.ubc.ca/transportation/cycling/discounts-and-resources/secure-bike-parking
+
+[12] University of California, Santa Barbara Police Department, "Crime Prevention & Safety," UC Santa Barbara. [Online]. Available: https://www.police.ucsb.edu/resources/crime-prevention-safety
+
+[13] Kavli Institute for Theoretical Physics, "Bicycles," University of California, Santa Barbara. [Online]. Available: https://www.kitp.ucsb.edu/visitors/before-your-visit/transportation/bicycles
+
+[14] University of Arizona Parking & Transportation Services, "Bicycles," University of Arizona. [Online]. Available: https://parking.arizona.edu/alt-transportation/bicycles
 
 </div>
-
-[^ivcsd]: Isla Vista is an unincorporated community, so it has no city council. The Community Services District's elected Board of Directors is the closest thing it has to one.
-
-[^fungus]: The real *Ophiocordyceps unilateralis* infects carpenter ants. An infected ant leaves its colony, clamps its jaws onto a leaf vein, and dies there, and the fungus then grows out of its head to release spores onto new ants. Fortunately, it is not known to infect humans.
