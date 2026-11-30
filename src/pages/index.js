@@ -9,7 +9,7 @@ const PAPER_URL = '/paper/whitepaper';
 const stats = [
   {value: '~70%', label: 'of 2025 UCSB larcenies were bike thefts'},
   {value: '27.9%', label: 'of surveyed students experienced bike theft or tampering'},
-  {value: '66.7%', label: 'support visible surveillance cameras at major bike racks'},
+  {value: '65.1%', label: 'support visible surveillance cameras at major bike racks'},
   {value: '50.0%', label: 'of non-bike owners are likely to use a UCSB short-term bicycle rental'},
 ];
 
@@ -23,7 +23,7 @@ const explorerTabs = [
       'Despite 7 miles of dedicated bike paths and 20,000+ racks, undergraduate bike commuting at UCSB has dropped 18% since 2016 as students seek other forms of transportation.',
     points: [
       'UCSB recorded 167 reported bike thefts out of 239 total larcenies in 2025 (~70%).',
-      'Only 37% of bike theft victims report incidents to police, leaving a large amount of incidents underrepresented in official records.',
+      'Only 37% of bike theft victims report incidents to police, leaving a large number of incidents underrepresented in official records.',
       'In our survey of 43 respondents, 10 students lost a whole bike and 2 had components removed at residence hall and Isla Vista racks.',
     ],
     href: `${PAPER_URL}#problem`,
@@ -65,7 +65,7 @@ const explorerTabs = [
     title: 'Privacy-Oriented Surveillance near Bicycle Racks',
     subtitle: 'Section 4.6',
     summary:
-      'Two-thirds of surveyed students (66.7%, mean 3.86/5.0) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy rules.',
+      'Two-thirds of surveyed students (65.1%) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy rules.',
     points: [
       'Targeted placement focused strictly around public bike racks and higher-risk locations',
       'Clear policies and restricted UCPD access related only to formal theft or safety investigations.',
@@ -106,7 +106,7 @@ const highlights = [
     title: 'Surveillance Support & Roadmap',
     description:
       '5-point Likert distribution of support for surveillance (mean 3.86/5.0)',
-    tags: ['66.7% Support', 'Clear Policy Regarding Privacy', '4'],
+    tags: ['65.1% Support', 'Clear Policy Regarding Privacy', '4'],
     href: `${PAPER_URL}#surveillance`,
   },
 ];
