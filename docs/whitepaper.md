@@ -163,7 +163,7 @@ The proposed UCSB program would incorporate elements of both models while addres
 
 ### 4.4 Program Implementation and Operations {#implementation}
 
-The viability of a university-supported bicycle rental program at UCSB would depend on the availability of funding, staffing, resources for maintenance and storage, as well as relatively convenient locations for pickups and returns. Establishing a limited pilot program would allow UCSB to evaluate these requirements before committing to a larger rental fleet or a permanent program.
+The viability of a university-supported bicycle rental program at UCSB would depend on the availability of funding, staffing, resources for maintenance and storage, as well as relatively convenient locations for pickups and returns. Establishing a limited pilot program would allow UCSB to evaluate these requirements before committing to a larger rental fleet or a permanent program in subsequent academic years.
 
 Initial fleet size and rental structure could be determined through an assessment of anticipated demand, existing rental services on campus and in Isla Vista, and projected costs. Student survey responses could be used to inform these decisions, particularly regarding the perceived usefulness of temporary bicycle access and the circumstances in which students would seek microtransportation. The availability of an appropriately sized fleet would be essential to maintaining program responsiveness without incurring unnecessary acquisition costs.
 
