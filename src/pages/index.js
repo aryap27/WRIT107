@@ -82,7 +82,7 @@ const highlights = [
     title: 'Theft Prevalence & Campus Hotspots',
     description:
       'Survey breakdown of whole-bike vs. component thefts (27.9% affected) and where incidents cluster across residence halls and Isla Vista.',
-    tags: ['n = 41 Survey', 'Hotspot Mapping', 'Figure 1'],
+    tags: ['43 Respondents', 'Locations of Incidents', '1'],
     href: `${PAPER_URL}#theft-extent`,
   },
   {
@@ -90,7 +90,7 @@ const highlights = [
     title: 'Short-Term Checkout Demand Split',
     description:
       'Cross-tabulation showing 50.0% of students without a personal bike are likely to use a PERM/BARC checkout system, versus 23.8% of current owners.',
-    tags: ['PERM / BARC', 'Access Equity', 'Figure 2'],
+    tags: ['PERM / BARC', 'Accessibility', '2'],
     href: `${PAPER_URL}#rental-program`,
   },
   {
@@ -98,7 +98,7 @@ const highlights = [
     title: 'Physical Security Priorities',
     description:
       'Student rankings across five physical interventions—led by higher rack density (46.2%) and integrated locking racks (35.9%).',
-    tags: ['Infrastructure', 'UC Davis & Cupertino Library Models', 'Figure 3'],
+    tags: ['Infrastructure', 'UC Davis & Cupertino Library Models', '3'],
     href: `${PAPER_URL}#parking`,
   },
   {
@@ -106,7 +106,7 @@ const highlights = [
     title: 'Surveillance Support & Roadmap',
     description:
       '5-point Likert distribution of support for surveillance (mean 3.86/5.0)',
-    tags: ['66.7% Support', 'Privacy Policy', 'Figure 4'],
+    tags: ['66.7% Support', 'Clear Policy Regarding Privacy', '4'],
     href: `${PAPER_URL}#surveillance`,
   },
 ];
