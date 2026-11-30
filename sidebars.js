@@ -90,9 +90,44 @@ const sidebars = {
           label: '4.2 Short-Term Bike Rental Program',
           href: `${PAPER}#rental-program`,
         },
-
+        {
+          type: 'link',
+          label: '4.3 Existing Programs',
+          href: `${PAPER}#existing-programs`,
+        },
+        {
+          type: 'link',
+          label: '4.4 Program Implementation',
+          href: `${PAPER}#implementation`,
+        },
+        {
+          type: 'link',
+          label: '4.5 Improvements to Bicycle Parking',
+          href: `${PAPER}#parking`,
+        },
+        {
+          type: 'link',
+          label: '4.6 Expansion of Surveillance',
+          href: `${PAPER}#surveillance`,
+        },
       ],
     },
+    {
+      type: 'link',
+      label: '5.0 Conclusion',
+      href: `${PAPER}#conclusion`,
+    },
+    {
+      type: 'category',
+      label: '6.0 Appendix',
+      collapsible: true,
+      collapsed: true,
+      items: [
+        {
+          type: 'link',
+          label: '6.1 Survey Methodology',
+          href: `${PAPER}#methodology`,
+        },
     {
       type: 'link',
       label: 'References',
