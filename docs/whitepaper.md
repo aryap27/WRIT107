@@ -1,12 +1,12 @@
 ---
 id: whitepaper
-title: Strengthening Campus Micromobility at UCSB
+title: Addressing Bicycle Theft at UCSB
 hide_title: true
 hide_table_of_contents: true
-description: "A white paper examining bicycle theft, parking security limitations, and temporary transportation barriers at UC Santa Barbara and Isla Vista, proposing a university-supported short-term bicycle rental program and modernized parking infrastructure."
+description: "A white paper examining bicycle theft, bicycle parking limitations, and barriers to temporary transportation at the University of California at Santa Barbara and Isla Vista, proposing a university-supported short-term bicycle rental program as well as for the expansion of parking infrastructure and surveillance."
 ---
 
-# Strengthening Campus Micromobility: Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara
+# Strengthening On-Campus Transportation: Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara
 
 <div className="byline">
 <span><strong>Arya Pathak</strong><br/>UC Santa Barbara</span>
