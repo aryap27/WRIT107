@@ -7,10 +7,10 @@ import styles from './index.module.css';
 const PAPER_URL = '/paper/whitepaper';
 
 const stats = [
-  {value: '~70%', label: 'of 2025 UCSB larcenies were bike thefts (167 of 239)'},
-  {value: '29.3%', label: 'of surveyed students experienced bike theft or tampering'},
+  {value: '~70%', label: 'of 2025 UCSB larcenies were bike thefts'},
+  {value: '27.9%', label: 'of surveyed students experienced bike theft or tampering'},
   {value: '66.7%', label: 'support visible surveillance cameras at major bike racks'},
-  {value: '50.0%', label: 'of non-bike owners likely to use campus short-term checkout'},
+  {value: '50.0%', label: 'of non-bike owners are likely to use a UCSB short-term bicycle rental'},
 ];
 
 const explorerTabs = [
@@ -18,13 +18,13 @@ const explorerTabs = [
     id: 'problem',
     tabLabel: '01. The Problem',
     title: 'Persistent Theft & Declining Bike Commuting',
-    subtitle: 'Section 3.0 • Campus Crime & Commuter Trends',
+    subtitle: 'Section 3.0 • Campus Crime & Transportation Trends',
     summary:
-      'Despite 7 miles of dedicated bike paths and 20,000+ racks, undergraduate bike commuting at UCSB dropped 18% since 2016 as theft, stripped components, and underreporting erode rider confidence.',
+      'Despite 7 miles of dedicated bike paths and 20,000+ racks, undergraduate bike commuting at UCSB has dropped 18% since 2016 as students seek other forms of transportation.',
     points: [
       'UCSB recorded 167 reported bike thefts out of 239 total larcenies in 2025 (~70%).',
-      'Only 37% of bike theft victims report incidents to police, leaving high-risk racks underrepresented in official records.',
-      'In our survey (n = 41 valid), 10 students lost a whole bike and 2 had parts stripped—concentrated at residence hall and Isla Vista racks.',
+      'Only 37% of bike theft victims report incidents to police, leaving a large amount of incidents underrepresented in official records.',
+      'In our survey of 43 respondents, 10 students lost a whole bike and 2 had components removed at residence hall and Isla Vista racks.',
     ],
     href: `${PAPER_URL}#problem`,
     cta: 'Read Problem Analysis →',
@@ -33,7 +33,7 @@ const explorerTabs = [
     id: 'rental',
     tabLabel: '02. Rental Program',
     title: 'University-Operated Short-Term Bike Checkout',
-    subtitle: 'Section 4.2–4.5 • PERM/BARC Integrated Rental Fleet',
+    subtitle: 'Section 4.2–4.4 • PERM/BARC Integrated Rental Fleet',
     summary:
       'Modeled on the University of Arizona CAT Wheels program while avoiding HOPR’s private-sponsorship collapse, a UCSB-owned fleet gives students immediate, zero-upfront emergency and short-term mobility.',
     points: [
@@ -46,9 +46,9 @@ const explorerTabs = [
   },
   {
     id: 'infrastructure',
-    tabLabel: '03. Racks & Lighting',
+    tabLabel: '03. Bicycle Parking',
     title: 'Targeted Parking Infrastructure Modernization',
-    subtitle: 'Section 4.6 • High-Density & Frame-Securing Racks',
+    subtitle: 'Section 4.5 • High-Density & Frame-Securing Racks',
     summary:
       'Upgrading overcrowded residence hall and academic bike lots directly addresses physical theft vulnerabilities and student-identified parking bottlenecks.',
     points: [
@@ -56,20 +56,20 @@ const explorerTabs = [
       '35.9% favored redesigned racks with integrated locking bars that secure both frame and wheels with a U-lock.',
       '23.1% supported enclosed, badge-access bike cages at hubs like the Library and Isla Vista transition points, paired with better nighttime lighting (20.5%).',
     ],
-    href: `${PAPER_URL}#parking-infrastructure`,
+    href: `${PAPER_URL}#parking`,
     cta: 'View Infrastructure Plan →',
   },
   {
     id: 'surveillance',
     tabLabel: '04. Surveillance',
-    title: 'Privacy-Governed Bike Rack Surveillance',
-    subtitle: 'Section 4.7',
+    title: 'Privacy-Oriented Surveillance near Bicycle Racks',
+    subtitle: 'Section 4.6',
     summary:
       'Two-thirds of surveyed students (66.7%, mean 3.86/5.0) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy rules.',
     points: [
-      'Scoped placement focused strictly on public bike racks and high-risk commuter corridors, avoiding residential interiors.',
-      'Clear automatic retention limits and restricted UCPD access tied only to formal theft or safety investigations.',
-      'Paired with streamlined digital theft reporting so UCSB can map real-time hotspots accurately.',
+      'Targeted placement focused strictly around public bike racks and higher-risk locations',
+      'Clear policies and restricted UCPD access related only to formal theft or safety investigations.',
+      'Closely paired with a more efficient theft reporting system so UCSB can determine locations of recurring theft accurately.',
     ],
     href: `${PAPER_URL}#surveillance`,
     cta: 'Read Governance Framework →',
@@ -81,7 +81,7 @@ const highlights = [
     num: '01.',
     title: 'Theft Prevalence & Campus Hotspots',
     description:
-      'Survey breakdown of whole-bike vs. component thefts (29.3% affected) and where incidents cluster across residence halls and Isla Vista.',
+      'Survey breakdown of whole-bike vs. component thefts (27.9% affected) and where incidents cluster across residence halls and Isla Vista.',
     tags: ['n = 41 Survey', 'Hotspot Mapping', 'Figure 1'],
     href: `${PAPER_URL}#theft-extent`,
   },
@@ -105,7 +105,7 @@ const highlights = [
     num: '04.',
     title: 'Surveillance Support & Roadmap',
     description:
-      'Full 5-point Likert distribution of camera support (mean 3.86/5.0) plus a phased 6-month pilot and 6–12 month campus rollout plan.',
+      '5-point Likert distribution of support for surveillance (mean 3.86/5.0)',
     tags: ['66.7% Support', 'Privacy Policy', 'Figure 4'],
     href: `${PAPER_URL}#surveillance`,
   },
