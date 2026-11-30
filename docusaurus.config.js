@@ -1,7 +1,7 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'UCSB Campus Micromobility White Paper',
+  title: 'UCSB Bicycle Theft White Paper',
   tagline: 'Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara',
   favicon: 'img/zombie.svg',
 
