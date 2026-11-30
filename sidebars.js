@@ -90,18 +90,8 @@ const sidebars = {
           label: '4.2 Short-Term Bike Rental Program',
           href: `${PAPER}#rental-program`,
         },
-        {
-          type: 'link',
-          label: '4.3 Precedent: UA CAT Wheels',
-          href: `${PAPER}#cat-wheels`,
-        },
 
       ],
-    },
-    {
-      type: 'link',
-      label: '5.0 Conclusion & Next Steps',
-      href: `${PAPER}#conclusion`,
     },
     {
       type: 'link',
