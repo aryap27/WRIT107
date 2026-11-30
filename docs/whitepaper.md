@@ -176,6 +176,17 @@ Potential funding sources may include institutional allocations, sustainability 
 ### 4.5 Improvements to Existing Bicycle Parking Infrastructure {#parking}
 
 ### 4.6 Expansion of Bicycle Parking Surveillance {#surveillance}
+In addition to physical improvements of bicycle racks, the university should evaluate the expansion of surveillance near bicycle parking and select pedestrian pathways. Existing camera coverage should be assessed alongside reported theft incidents and parking demand to identify locations where additional monitoring may be beneficial. Surveillance placement should prioritize areas where recurring incidents, limited visibility, or insufficient existing coverage may present identifiable security concerns.
+
+Surveillance may provide a deterrent by increasing the perceived likelihood of detection and may support investigations when incidents occur. However, its effectiveness depends on the placement, transparency, and monitoring practices alongside other preventive measures taken to combat bicycle theft. Cameras positioned without consideration of the layout or visibility may provide limited benefits, particularly when bicycles are obstructed or outside monitored areas. Locations surrounding the UCSB Lagoon, residential halls, and select areas in Isla Vista may warrant consideration for additional surveillance to prevent crime and contribute to the safety of students.
+
+A systematic review conducted in 2019, [CCTV Surveillance for Crime Prevention: A 40-Year Systematic Review with Meta-Analysis](https://crimesolutions.ojp.gov/ratedpractices/closed-circuit-television-cctv-surveillance?utm) [15], examined the effectiveness of surveillance across multiple environments. The researchers consistently found that the implementation of surveillance and CCTV was associated with reductions in crime in parking facilities. These findings also indicate that surveillance was more effective when actively monitored or combined with additional preventive measures. These results support the consideration of surveillance in bicycle parking facilities as a deterrent to theft, although the effectiveness of individual installations depends on the conditions of their implementation.
+
+ 
+Research specifically examining bicycle theft suggested that visible deterrence may influence theft behavior. Daniel Nettle, Kenneth Nott, and Melissa Bateson, in [‘Cycle thieves, we are watching you': impact of a simple signage intervention against bicycle theft](https://pubmed.ncbi.nlm.nih.gov/23251615/) [16], investigated the effects of “watching eyes” signage near bicycle parking. The study reported a decline in theft at intervention locations, although theft was observed to increase at control locations without any signage, suggesting the possibility of displacement. The findings of this study suggest that preventative interventions, such as increased surveillance or simple signage, may influence the distribution of theft across different locations rather than completely eliminating theft across an entire area.
+
+The implementation of additional surveillance would also require appropriate privacy-related policies and safeguards. Clear policies should establish camera placement, recording retention, access to footage, and procedures governing surveillance data. Ultimately, surveillance should serve to complement improved bicycle parking infrastructure and existing preventative measures rather than replace student access to effective locking equipment.
+
 
 ## 5.0 Conclusion and Call to Action {#conclusion}
 
@@ -224,4 +235,7 @@ Accordingly, the survey is used to identify student concerns, inform potential i
 
 [14] University of Arizona Parking & Transportation Services, "Bicycles," University of Arizona. [Online]. Available: https://parking.arizona.edu/alt-transportation/bicycles
 
+[15] National Institute of Justice. “Practice Profile: Closed-Circuit Television (CCTV) Surveillance.” crimesolutions.ojp.gov/ratedpractices/closed-circuit-television-cctv-surveillance 
+
+[16] Nettle, Daniel, Kenneth Nott, and Melissa Bateson. “'Cycle Thieves, We Are Watching You': Impact of a Simple Signage Intervention against Bicycle Theft.” (2012): pubmed.ncbi.nlm.nih.gov/23251615/
 </div>
