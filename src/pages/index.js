@@ -123,7 +123,7 @@ export default function Home() {
         <section className={styles.hero}>
           <div className={styles.heroInner}>
             <span className={styles.eyebrow}>
-              IV SOLUTIONS • UC SANTA BARBARA • WHITE PAPER
+              UC SANTA BARBARA • WHITE PAPER
             </span>
             <h1 className={styles.heroTitle}>
               Strengthening Campus Micromobility at{' '}
