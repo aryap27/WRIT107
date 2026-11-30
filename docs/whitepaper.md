@@ -9,10 +9,10 @@ description: "A white paper examining bicycle theft, parking security limitation
 # Strengthening Campus Micromobility: Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara
 
 <div className="byline">
-<span><strong>Arya Pathak</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>Kaelyn Macaraeg</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>Nolan Suarez</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>Alana Akbas</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Arya Pathak</strong><br/>UC Santa Barbara</span>
+<span><strong>Kaelyn Macaraeg</strong><br/>UC Santa Barbara</span>
+<span><strong>Nolan Suarez</strong><br/>UC Santa Barbara</span>
+<span><strong>Alana Akbas</strong><br/>UC Santa Barbara</span>
 </div>
 
 ## 1.0 Abstract {#abstract}
