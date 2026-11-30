@@ -98,8 +98,8 @@ const highlights = [
     title: 'Physical Security Priorities',
     description:
       'Student rankings across five physical interventions—led by higher rack density (46.2%) and integrated locking racks (35.9%).',
-    tags: ['Infrastructure', 'UC Davis & UBC Models', 'Figure 3'],
-    href: `${PAPER_URL}#parking-infrastructure`,
+    tags: ['Infrastructure', 'UC Davis & Cupertino Library Models', 'Figure 3'],
+    href: `${PAPER_URL}#parking`,
   },
   {
     num: '04.',
