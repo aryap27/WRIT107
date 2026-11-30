@@ -181,7 +181,14 @@ Potential funding sources may include institutional allocations, sustainability 
 
 ## 6.0 Appendix 
 
-### 6.1 Survey Methodology {#methodology}
+### 6.1 Survey Methodology and Limitations {#methodology}
+
+A survey was conducted between October 22nd and November 3rd, 2026, to examine student experiences with bicycle transportation, bicycle security, and access to temporary transportation. The 43 responses addressed bicycle usage, residential location, previous experiences with theft or tampering, perceptions of existing security measures, and preferences regarding potential institutional interventions. Respondents were also asked to evaluate the implementation of surveillance cameras, bicycle parking improvements, and a university-operated bicycle rental program. 
+
+The survey incorporated closed-ended and open-ended questions to obtain quantitative responses and individual student perspectives. The findings provide supplementary insight into the challenges identified throughout this proposal. However, the limited sample size and the voluntary participation of respondents restrict the ability to generalize the results of the survey to the broader USCB student population. Additionally, responses concerning proposed interventions reflect individual perceptions and preferences rather than demonstrated effectiveness, anticipated participation, or operational feasibility. 
+
+Accordingly, the survey is used to identify student concerns, inform potential intervention priorities, and establish preliminary evidence on areas that necessitate further improvement. Further evaluation through a university-supported pilot program would be necessary to determine actual demand, costs for implementation, and operation of the program.
+
 
 
 
