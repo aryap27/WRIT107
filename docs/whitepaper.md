@@ -22,8 +22,8 @@ Bicycle transportation constitutes a fundamental component of campus mobility at
 Addressing these limitations requires an institutional approach that considers the effectiveness of both preventive measures and the accessibility of affordable transportation alternatives. This report examines the prevalence of bicycle theft at UCSB and Isla Vista (IV), its implications for student transportation and financial accessibility, and the limitations of existing security measures and bicycle-sharing initiatives. It proposes an integrated framework consisting of a university-supported, short-term bicycle checkout program, improvements to bicycle parking infrastructure, and targeted surveillance in high-risk locations. Through institutional investment as well as evidence-based implementation and evaluation, these initiatives aim to mitigate disruptions in transportation, strengthen bicycle security, and improve the reliability of transportation at UCSB.
 
 :::info[Key Findings from Our UCSB Student Survey]
-- **28.5%** of valid respondents (12 of 42) have experienced bicycle theft or tampering at UCSB or in Isla Vista, with **10 losing an entire bicycle**.
-- **66.7%** of respondents (28 of 42; mean 3.86/5.0) support installing visible surveillance cameras overlooking major campus bike racks.
+- **28.6%** of valid respondents (12 of 42) have experienced bicycle theft or tampering at UCSB or in Isla Vista, with **10 losing an entire bicycle**.
+- **66.7%** of respondents (28 of 42) support installing visible surveillance cameras overlooking major campus bike racks.
 - **52.1%** of respondents who do not currently own a personal bicycle (11 of 21) report they are likely or very likely to use a university-operated short-term bike checkout system.
 :::
 
@@ -49,6 +49,9 @@ Despite decades of investment in bicycle infrastructure, bicycle theft remains a
 ### 3.1 The Extent of Bicycle Theft and Use at UCSB {#theft-extent}
 
 Bicycle theft is a persistent concern within the transportation setting, where the high concentration of bicycles throughout campus and Isla Vista creates substantial demand for secure parking as well as opportunities for compromising the reliability of campus transportation. However, the availability of designated bicycle racks does not necessarily ensure adequate protection against theft. According to the [Santa Barbara County Crime Statistics](https://www.gnsguard.com/santa-barbara-county-crime-statistics/) [2], the UCSB Police Department recorded 167 reported bicycle thefts out of 239 larceny offenses in 2025, representing approximately **70% of the total larceny offenses** during this period. The disproportionate representation of bicycle theft within larceny statistics demonstrates the significance of bicycle security as an institutional concern.
+
+![theft](/img/theftdata.png)
+<p> <strong> Figure 1.</strong> Bicycle theft and tampering prevalence among surveyed UCSB students (n = 42) and reported incident locations among affected students (n = 12, multi-select). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 :::info[Student Experiences]
 Student experiences further illustrate the extent of this issue. A survey conducted for this proposal recorded 42 responses, of which 12 respondents reported experiencing bicycle theft or tampering at UCSB or in IV. These incidents involved the theft of entire bicycles and individual components and occurred across campus residence hall racks, popular campus parking facilities, public racks, and private residential properties. Although the survey's limited sample prevents generalizing the prevalence of bicycle theft across the broader student population, its responses provide insight into the consequences of theft for individual transportation and demonstrate the direct relevance of bicycle theft to surveyed students and the range of environments in which it occurs.
