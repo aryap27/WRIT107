@@ -167,8 +167,6 @@ Survey results reinforce the value of this checkout model, especially among stud
 ![like](/img/likihood.png)
 <p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
-</p>
-
 
 :::info[BARC and University Identification]
 In order to maximize student usage, program administration would be integrated with the university's existing student identification and **Business Activity Report and Charging (BARC)** account system to facilitate student verification, documentation of equipment, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and **SSO authentication systems via Duo Mobile** could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, **functioning as an accountability mechanism rather than a financial prerequisite for participation.** This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
@@ -219,8 +217,12 @@ Potential funding sources may include institutional allocations, sustainability 
 
 While a rental program would prove an alternative for when students cannot access their own bikes, improving existing bicycle parking would help address the conditions that make bicycles vulnerable to theft. The availability of designated parking spaces does not necessarily ensure adequate security, particularly in areas where rack design, capacity, or placement limits students’ ability to secure their bicycles effectively. 
 
-![davis](/img/UCdavis.jpg)
-<p><strong>Image:</strong> Bike rack with a light blue bike at the University of California, Davis. Photograph taken by Eric E. Johnson.</p>
+:::info[Student Experience] 
+Our student survey reinforces these priorities. Among the 42 total survey respondents, responses regarding the physical interventions that would most improve student confidence in parking a bicycle on campus or in Isla Vista (multi-select) break down as follows: 18 respondents (42.9%) selected a higher density of standard racks to reduce peak-hour overcrowding, and 14 respondents (33.3%) favored redesigned bike racks with integrated locking bars or compartments. Additional support included 9 respondents (21.4%) for enclosed, badge-access bike cages at high-density hubs (such as the Library and Isla Vista transition points), 8 respondents (19.0%) for better nighttime pathway and rack lighting, 7 respondents (16.7%) for university-subsidized or free heavy-duty U-locks distributed at orientation or move-in, and 3 respondents (7.1%) who did not specify an intervention.
+:::
+
+![phys](/img/physical.png)
+<p><strong>Figure 3.</strong> Student-selected physical interventions most likely to improve bicycle parking confidence on campus and in Isla Vista. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 [UC Davis’s Rack ‘Em Up](https://www.ucdavis.edu/magazine/rack-em-up) [10] initiative provides a relevant example of effective institutional investment in bicycle parking infrastructure. The university’s earlier rack designs primarily supported only bicycle wheels, offering limited stability and leaving the remaining frames susceptible to theft. However, subsequent designs have evolved to better secure both the frame and wheels simultaneously, and more recent installations have been innovated to accommodate higher parking densities through staggered positioning and protective materials to reduce contact between bicycles. These improvements also allow **individual racks to be replaced when damaged without requiring the replacement of an entire parking installation**, potentially reducing the cost of maintenance and replacement. [10]
 
