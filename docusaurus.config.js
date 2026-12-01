@@ -47,9 +47,9 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: '107T White Paper Series',
+        title: 'WRIT107T White Paper',
         logo: {
-          alt: 'IV Solutions mark',
+          alt: 'IV Solutions',
           src: 'img/bicycle_icon.svg',
         },
         items: [
