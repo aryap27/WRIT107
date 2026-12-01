@@ -165,7 +165,7 @@ Survey results reinforce the value of this checkout model, especially among stud
 :::
 
 ![like](/img/likihood.png)
-<p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.
+<p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 </p>
 
