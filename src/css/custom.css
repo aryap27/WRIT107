@@ -312,7 +312,8 @@ html {
   line-height: 1.45;
 }
 
-.markdown p:has(> strong:first-child):has(+ table) {
+.markdown p:has(> strong:first-child):has(+ table),
+.markdown p:has(> img) + p:has(> strong:first-child) {
   font-family: var(--paper-sans);
   font-size: 0.9rem;
   line-height: 1.5;
