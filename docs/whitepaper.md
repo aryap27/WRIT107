@@ -69,7 +69,7 @@ Reliable transportation is an important component of maintaining consistent part
 
 Although bicycles generally provide a comparatively economical and less expensive alternative to motorized transportation, maintaining reliable bicycle access requires continued financial investment:
 
-:::info[**Financial Barriers to Bicycle Ownership**]
+:::info[Financial Barriers to Bicycle Ownership**]
 
 - Initial purchase or replacement of a bicycle
 - Routine maintenance and mechanical repairs
@@ -77,6 +77,8 @@ Although bicycles generally provide a comparatively economical and less expensiv
 - Secure locking equipment
 - Additional accessories
 - Alternative transportation during periods of bicycle inaccessibility
+  
+:::
 
 These expenses become particularly burdensome when bicycles are stolen or damaged unexpectedly, requiring students to finance repairs or replacement costs while arranging alternative transportation and managing existing educational and living expenses.
 
