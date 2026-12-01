@@ -301,19 +301,21 @@ html {
   box-shadow: 0 6px 22px rgba(7, 27, 43, 0.06);
 }
 
-.markdown p:has(> img) + p > em:only-child {
+.markdown img + p,
+.markdown p:has(img) + p:has(> em:only-child),
+.markdown p:has(img) + p:has(> strong:first-child) {
   display: block;
   width: 75%;
   max-width: 650px;
-  margin: 0 auto 2rem;
+  margin: 0 auto 2rem !important;
   text-align: center;
-  font-size: 0.85rem;
-  color: var(--paper-muted);
+  font-family: var(--paper-sans);
+  font-size: 0.85rem !important;
+  color: var(--paper-muted) !important;
   line-height: 1.45;
 }
 
-.markdown p:has(> strong:first-child):has(+ table),
-.markdown p:has(> img) + p:has(> strong:first-child) {
+.markdown p:has(> strong:first-child):has(+ table) {
   font-family: var(--paper-sans);
   font-size: 0.9rem;
   line-height: 1.5;
