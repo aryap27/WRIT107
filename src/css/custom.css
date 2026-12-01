@@ -1,4 +1,15 @@
-@import url('https://googleapis.com');
+/**
+ * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
+ * with the Docusaurus presets. I've added the paper variables to give you more control over the
+ * look of your document. Experiment with the different variables to see what happens.
+ */
+
+/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* You can play around with the color scheme and fonts in this section of the document */
+
 
 :root {
   --paper-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -203,10 +214,7 @@ html {
    White Paper Reading Surface
    ======================== */
 .markdown {
-  width: 85%;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 1rem;
+  max-width: 100%;
 }
 
 .markdown > h1:first-child {
@@ -288,28 +296,16 @@ html {
 }
 
 /* ========================
-   Figures & Captions
+   Figures & Tables
    ======================== */
 .markdown img {
   display: block;
-  width: 80%;
-  max-width: 650px;
-  height: auto;
-  margin: 1.85rem auto 0.65rem;
+  margin: 1.85rem auto 0.85rem;
   background: #FFFFFF;
   border: 1px solid var(--paper-rule);
   border-radius: 12px;
-  padding: 0.75rem;
+  padding: 0.85rem;
   box-shadow: 0 6px 22px rgba(7, 27, 43, 0.06);
 }
 
-.markdown p:has(> img) + p > em:only-child {
-  display: block;
-  width: 75%;
-  max-width: 650px;
-  margin: 0 auto 2rem;
-  text-align: center;
-  font-size: 0.85rem;
-  color: var(--paper-muted);
-  line-height: 1.45;
-}
+.markdown p:has(> strong:first-child) {
