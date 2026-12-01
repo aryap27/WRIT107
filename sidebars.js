@@ -67,11 +67,6 @@ const sidebars = {
           label: '3.5 Underreporting & Data Gaps',
           href: `${PAPER}#underreporting`,
         },
-        {
-          type: 'link',
-          label: '3.6 Survey Methodology & Limitations',
-          href: `${PAPER}#survey-methodology`,
-        },
       ],
     },
     {
@@ -126,7 +121,7 @@ const sidebars = {
         {
           type: 'link',
           label: '6.1 Survey Methodology',
-          href: `${PAPER}#methodology`,
+          href: `${PAPER}#survey-methodology`,
         },
       ],
     },
