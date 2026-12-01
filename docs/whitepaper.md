@@ -191,7 +191,7 @@ Potential funding sources may include institutional allocations, sustainability 
 While a rental program would prove an alternative for when students cannot access their own bikes, improving existing bicycle parking would help address the conditions that make bicycles vulnerable to theft. The availability of designated parking spaces does not necessarily ensure adequate security, particularly in areas where rack design, capacity, or placement limits students’ ability to secure their bicycles effectively. 
 
 ![davis](/img/UCdavis.jpg)
-<p><strong>Image:</Bike rack with a light blue bike at the University of California, Davis. Photograph taken by Eric E. Johnson.</p>
+<p><strong>Image:</strong>Bike rack with a light blue bike at the University of California, Davis. Photograph taken by Eric E. Johnson.</p>
 
 [UC Davis’s Rack ‘Em Up](https://www.ucdavis.edu/magazine/rack-em-up) [10] initiative provides a relevant example of effective institutional investment in bicycle parking infrastructure. The university’s earlier rack designs primarily supported only bicycle wheels, offering limited stability and leaving the remaining frames susceptible to theft. However, subsequent designs have evolved to better secure both the frame and wheels simultaneously, and more recent installations have been innovated to accommodate higher parking densities through staggered positioning and protective materials to reduce contact between bicycles. These improvements also allow **individual racks to be replaced when damaged without requiring the replacement of an entire parking installation**, potentially reducing the cost of maintenance and replacement. [10]
 
