@@ -271,5 +271,9 @@ Accordingly, the survey is used to identify student concerns, inform potential i
 
 [15] National Institute of Justice. “Practice Profile: Closed-Circuit Television (CCTV) Surveillance.” crimesolutions.ojp.gov/ratedpractices/closed-circuit-television-cctv-surveillance 
 
-[16] Nettle, Daniel, Kenneth Nott, and Melissa Bateson. “'Cycle Thieves, We Are Watching You': Impact of a Simple Signage Intervention against Bicycle Theft.” (2012): pubmed.ncbi.nlm.nih.gov/23251615/
+[16] Daniel Nettle, Kenneth Nott, and Melissa Bateson. “'Cycle Thieves, We Are Watching You': Impact of a Simple Signage Intervention against Bicycle Theft.” (2012): pubmed.ncbi.nlm.nih.gov/23251615/
+
+[17] Jennifer Shearin, Walk Bike Cupertino. "New Integral Lock Bike Racks at the Library" (2021): https://walkbikecupertino.org/2021/01/new-integral-lock-bike-racks-at-the-library/
+
+
 </div>
