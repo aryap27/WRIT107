@@ -382,11 +382,11 @@ html {
 
   .main-wrapper,
   article {
-    max-width: 100%;
+    max-width: 90%;
   }
 
   .markdown {
-    max-width: 100%;
+    max-width: 90%;
     font-size: 12pt;
   }
 
