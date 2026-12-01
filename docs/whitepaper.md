@@ -32,10 +32,8 @@ Addressing these limitations requires an institutional approach that considers t
 
 Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [1], [13].
 
-<img src="/img/Old_Biking.jpg" alt="The Varsity Bike Shop in 1997" width="400" />
-<sub>The Varsity Bike Shop in 1997 via La Cumbre archives obtained through <em>Daily Nexus</em></sub>
-
-
+![The Varsity Bike Shop in 1997](/img/Old_Biking.jpg)
+*The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus*
 
 The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depends not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
 
