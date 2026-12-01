@@ -28,7 +28,7 @@ Addressing these limitations requires an institutional approach that considers t
 :::
 
 ![bicycles](/img/blue_bicycles.jpg)
-<p><strong>Image:</strong>Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper. </p>
+<p><strong>Image:</strong> Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper. </p>
 
  
 ## 2.0 Introduction: Overview and Context {#introduction}
