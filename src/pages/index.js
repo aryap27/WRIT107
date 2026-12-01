@@ -8,9 +8,9 @@ const PAPER_URL = '/paper/whitepaper';
 
 const stats = [
   {value: '~70%', label: 'of 2025 UCSB larcenies were bike thefts'},
-  {value: '27.9%', label: 'of surveyed students experienced bike theft or tampering'},
-  {value: '65.1%', label: 'support visible surveillance cameras at major bike racks'},
-  {value: '50.0%', label: 'of non-bike owners are likely to use a UCSB short-term bicycle rental'},
+  {value: '28.5%', label: 'of surveyed students experienced bike theft or tampering'},
+  {value: '66.7%', label: 'support visible surveillance cameras at major bike racks'},
+  {value: '52.1%', label: 'of non-bike owners are likely to use a UCSB short-term bicycle rental'},
 ];
 
 const explorerTabs = [
@@ -24,7 +24,7 @@ const explorerTabs = [
     points: [
       'UCSB recorded 167 reported bike thefts out of 239 total larcenies in 2025 (~70%).',
       'Only 37% of bike theft victims report incidents to police, leaving a large number of incidents underrepresented in official records.',
-      'In our survey of 43 respondents, 10 students lost a whole bike and 2 had components removed at residence hall and Isla Vista racks.',
+      'In our survey of 42 respondents, 10 students lost a whole bike and 2 had components removed at residence hall and Isla Vista racks.',
     ],
     href: `${PAPER_URL}#problem`,
     cta: 'Read Problem Analysis →',
