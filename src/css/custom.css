@@ -308,7 +308,7 @@ html {
   width: 75%;
   max-width: 650px;
   margin: 0 auto 2rem !important;
-  text-align: center;
+  text-align: left;
   font-family: var(--paper-sans);
   font-size: 0.85rem !important;
   color: var(--paper-muted) !important;
