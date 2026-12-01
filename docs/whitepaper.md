@@ -27,7 +27,7 @@ Addressing these limitations requires an institutional approach that considers t
 - **50.0%** of respondents who do not currently own a personal bicycle (10 of 20) report they are likely or very likely to use a university-operated short-term bike checkout system.
 :::
 ![bicycles](/img/blue_bicycles.jpg)
-<p><strong>Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper.</p>
+<p><strong>Image:</strong>Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper. </p>
 
  
 ## 2.0 Introduction: Overview and Context {#introduction}
