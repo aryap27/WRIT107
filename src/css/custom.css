@@ -1,15 +1,4 @@
-/**
- * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
- * with the Docusaurus presets. I've added the paper variables to give you more control over the
- * look of your document. Experiment with the different variables to see what happens.
- */
-
-/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
-
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
-/* You can play around with the color scheme and fonts in this section of the document */
-
+@import url('https://googleapis.com');
 
 :root {
   --paper-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -214,7 +203,9 @@ html {
    White Paper Reading Surface
    ======================== */
 .markdown {
-  max-width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
 }
 
 .markdown > h1:first-child {
@@ -296,103 +287,27 @@ html {
 }
 
 /* ========================
-   Figures & Tables
+   Figures & Captions
    ======================== */
 .markdown img {
   display: block;
-  margin: 1.85rem auto 0.85rem;
+  max-width: 560px;
+  width: 100%;
+  height: auto;
+  margin: 1.85rem auto 0.65rem;
   background: #FFFFFF;
   border: 1px solid var(--paper-rule);
   border-radius: 12px;
-  padding: 0.85rem;
+  padding: 0.75rem;
   box-shadow: 0 6px 22px rgba(7, 27, 43, 0.06);
 }
 
-.markdown p:has(> strong:first-child) {
-  font-family: var(--paper-sans);
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--paper-muted);
-}
-
-.markdown table {
-  display: table;
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-family: var(--paper-sans);
-  font-size: 0.93rem;
-  border: 1px solid var(--paper-rule);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px rgba(7, 27, 43, 0.04);
-  margin: 0.85rem 0 1.85rem;
-}
-
-.markdown table thead tr {
-  background: var(--brand-navy);
-  color: #FFFFFF;
-}
-
-.markdown table th {
-  font-family: var(--paper-display);
-  color: #FFFFFF;
-  font-weight: 600;
-  border: none;
-  padding: 0.8rem 0.95rem;
-  text-align: left;
-}
-
-.markdown table td {
-  border-top: 1px solid var(--paper-rule);
-  border-left: none;
-  border-right: none;
-  border-bottom: none;
-  padding: 0.7rem 0.95rem;
-  vertical-align: top;
-}
-
-.markdown table tbody tr:nth-child(even) {
-  background: var(--paper-inset);
-}
-
-.markdown table tbody tr:hover {
-  background: var(--brand-aqua-soft);
-}
-
-.footnotes {
-  margin-top: 3rem;
-  padding-top: 1rem;
-  font-family: var(--paper-sans);
+.markdown p:has(> img) + p > em:only-child {
+  display: block;
+  max-width: 560px;
+  margin: 0 auto 2rem;
+  text-align: center;
   font-size: 0.85rem;
   color: var(--paper-muted);
+  line-height: 1.45;
 }
-
-@media print {
-  .navbar,
-  .theme-doc-sidebar-container,
-  .theme-doc-toc-desktop,
-  .theme-doc-footer,
-  .pagination-nav,
-  .footer,
-  .theme-doc-breadcrumbs,
-  .theme-back-to-top-button {
-    display: none;
-  }
-
-  .main-wrapper,
-  article {
-    max-width: 100%;
-  }
-
-  .markdown {
-    max-width: 100%;
-    font-size: 12pt;
-  }
-
-  a {
-    color: inherit;
-  }
-};
-  
-
