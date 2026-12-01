@@ -304,15 +304,15 @@ html {
 .markdown p:has(img) + p:has(> em:only-child),
 .markdown p:has(img) + p:has(> strong:first-child) {
   display: block;
-  width: 85%;
-  max-width: 750px;
-  margin: 0 auto 2rem !important;
-  text-align: left;
+  width: 100%;
+  margin: 0 0 2rem !important;
+  text-align: left !important;
   font-family: var(--paper-sans);
   font-size: 0.85rem !important;
   color: var(--paper-muted) !important;
   line-height: 1.45;
 }
+
 
 .markdown p:has(> strong:first-child):has(+ table) {
   font-family: var(--paper-sans);
