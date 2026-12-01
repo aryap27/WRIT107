@@ -190,7 +190,7 @@ While a rental program would prove an alternative for when students cannot acces
 
 [UC Davis’s Rack ‘Em Up](https://www.ucdavis.edu/magazine/rack-em-up) [10] initiative provides a relevant example of effective institutional investment in bicycle parking infrastructure. The university’s earlier rack designs primarily supported only bicycle wheels, offering limited stability and leaving the remaining frames susceptible to theft. However, subsequent designs have evolved to better secure both the frame and wheels simultaneously, and more recent installations have been innovated to accommodate higher parking densities through staggered positioning and protective materials to reduce contact between bicycles. These improvements also allow individual racks to be replaced when damaged without requiring the replacement of an entire parking installation. [10]
 
-![Cupertino](img/cupertino.jpg)
+![Cupertino](/img/cupertino.jpg)
 <p><strong>Image:</strong> New Bikeep racks located near the front of the Cupertino library entrance.</p>  
 
 Similarly, in 2021, the city of Cupertino installed [Bikeep bicycle racks](https://walkbikecupertino.org/2021/01/new-integral-lock-bike-racks-at-the-library/) [17] with integrated locking mechanisms outside its public library []. These racks used a steel locking arm that secured both the bicycle frame and the front wheel, which users can operate through a mobile app. Implementing similar infrastructure at UCSB could reduce student dependency on less secure equipment while producing an additional parking option for students who cannot afford a lock. UCSB could adopt a combination of improved conventional racks and integrated lock bicycle parking stations in select areas of high demand.
@@ -214,7 +214,7 @@ The implementation of additional surveillance would also require appropriate pri
 
 ## 5.0 Conclusion and Call to Action {#conclusion}
 
-UCSB should adopt a more proactive approach to bicycle security and transportation accessibility, by shifting from a reliance on individual preventative measures towards coordinated institutional investment. We recommend that UCSB Transportation and parking services, in collaboration with Associated Students, the A.S Bike Shop, and the UCSB police department, evaluate the feasibility of establishing a university supported bicycle checkout system, while prioritizing improvements to existing bicycle parking and surveillance infrastructure.
+UCSB should adopt a more proactive approach to bicycle security and transportation accessibility by shifting from a reliance on individual preventative measures towards coordinated institutional investment. We recommend that UCSB Transportation and Parking Services, in collaboration with Associated Students, the A.S. Bike Shop, and the UCSB police department, evaluate the feasibility of establishing a university-supported bicycle rental system, while prioritizing improvements to existing bicycle parking and surveillance infrastructure.
 
 Initial efforts should focus on identifying high-risk parking locations, assessing current infrastructure, establishing funding opportunities, and developing a limited bicycle rental pilot program within the next six months. Following that, the university should evaluate student participation, bicycle return rates, operating costs, reported theft incidents, and student perceptions of security to determine the feasibility of expansion in the next year.
 
