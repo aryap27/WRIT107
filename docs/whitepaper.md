@@ -160,6 +160,16 @@ A university-supported bicycle rental program would provide students with access
 
 Emergency loans would be *complimentary*, immediate vehicle loans for students who do not have access to their personal bicycle and would remain accessible without upfront payment to ensure financial constraints do not prevent students from obtaining access to temporary transportation. Longer, extended rental periods may accommodate students awaiting bicycle repairs or experiencing prolonged transportation disruptions. A *nominal* rental fee may be considered for extended use to offset operational and maintenance expenses, with pricing subject to an assessment of program costs and student accessibility. Rental policies should distinguish emergency transportation needs from prolonged or short-term use to ensure that limited availability remains responsive to immediate student transportation needs.
 
+:::info[Student Experiences]
+Survey results reinforce the value of this checkout model, especially among students who do not currently own a personal bicycle. When analyzed cross 42 analyzed responses, and segmented by current bike ownership, 52% of students without a personal bicycle rated themselves likely or very likely (4–5 on a 5-point scale) to use a university-operated short-term bike checkout system tied to their PERM/BARC account, compared to 24% of current bike owners.
+:::
+
+![like](/img/likihood.png)
+<p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.
+
+</p>
+
+
 :::info[BARC and University Identification]
 In order to maximize student usage, program administration would be integrated with the university's existing student identification and **Business Activity Report and Charging (BARC)** account system to facilitate student verification, documentation of equipment, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and **SSO authentication systems via Duo Mobile** could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, **functioning as an accountability mechanism rather than a financial prerequisite for participation.** This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
 :::
@@ -251,7 +261,7 @@ UCSB should adopt a more proactive approach to bicycle security and transportati
 Initial efforts should focus on identifying high-risk parking locations, assessing current infrastructure, establishing funding opportunities, and developing a limited bicycle rental pilot program within the next six months. Following that, the university should evaluate student participation, bicycle return rates, operating costs, reported theft incidents, and student perceptions of security to determine the feasibility of expansion in the next year.
 :::
 
-Ultimately, these approaches address different aspects of the same problem. Improved parking and surveillance would focus on protecting bicycles students already own, while a university-supported rental program would provide an alternative for when students cannot access or afford their own. Neither approach alone would eliminate bicycle theft or resolve all transportation barriers. **However, evaluating their costs, practicality, and potential benefits would allow UCSB to identify improvements that respond to student experiences and strengthen the accessibility and security of bicycle transportation across campus.**
+Ultimately, these approaches address different aspects of the same problem. Improved parking and surveillance would focus on protecting bicycles students already own, while a university-supported rental program would provide an alternative for when students cannot access or afford their own. Neither approach alone would eliminate bicycle theft or resolve all transportation barriers. **However, evaluating their costs, practicality, and potential benefits would allow UCSB to identify improvements that respond to  and strengthen the accessibility and security of bicycle transportation across campus.**
 
 ![ucsb](/img/ucsb.jpg)
 <p><strong>Image:</strong> Bicycle path in front of the HSSB, obtained through the UCSB Department of History</p>
@@ -264,7 +274,7 @@ For a university whose identity and infrastructure have been shaped by bicycle t
 
 ### 6.1 Survey Methodology and Limitations {#survey_methodology}
 
-A survey was conducted between October 22nd and November 3rd, 2026, to examine student experiences with bicycle transportation, bicycle security, and access to temporary transportation. The 42 responses addressed bicycle usage, residential location, previous experiences with theft or tampering, perceptions of existing security measures, and preferences regarding potential institutional interventions. Respondents were also asked to evaluate the implementation of surveillance cameras, bicycle parking improvements, and a university-operated bicycle rental program. 
+A survey was conducted between October 22nd and November 3rd, 2026, to examine  with bicycle transportation, bicycle security, and access to temporary transportation. The 42 responses addressed bicycle usage, residential location, previous experiences with theft or tampering, perceptions of existing security measures, and preferences regarding potential institutional interventions. Respondents were also asked to evaluate the implementation of surveillance cameras, bicycle parking improvements, and a university-operated bicycle rental program. 
 
 The survey incorporated closed-ended and open-ended questions to obtain quantitative responses and individual student perspectives. The findings provide supplementary insight into the challenges identified throughout this proposal. However, the limited sample size and the voluntary participation of respondents restrict the ability to generalize the results of the survey to the broader USCB student population. Additionally, responses concerning proposed interventions reflect individual perceptions and preferences rather than demonstrated effectiveness, anticipated participation, or operational feasibility. 
 
