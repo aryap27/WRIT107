@@ -203,9 +203,10 @@ html {
    White Paper Reading Surface
    ======================== */
 .markdown {
-  max-width: 720px;
+  width: 85%;
+  max-width: 900px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 1rem;
 }
 
 .markdown > h1:first-child {
@@ -291,8 +292,8 @@ html {
    ======================== */
 .markdown img {
   display: block;
-  max-width: 560px;
-  width: 100%;
+  width: 80%;
+  max-width: 650px;
   height: auto;
   margin: 1.85rem auto 0.65rem;
   background: #FFFFFF;
@@ -304,7 +305,8 @@ html {
 
 .markdown p:has(> img) + p > em:only-child {
   display: block;
-  max-width: 560px;
+  width: 75%;
+  max-width: 650px;
   margin: 0 auto 2rem;
   text-align: center;
   font-size: 0.85rem;
