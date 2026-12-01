@@ -214,7 +214,7 @@ html {
    White Paper Reading Surface
    ======================== */
 .markdown {
-  max-width: 90%;
+  max-width: 100%;
 }
 
 .markdown > h1:first-child {
