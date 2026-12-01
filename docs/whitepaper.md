@@ -215,7 +215,7 @@ The implementation of additional surveillance would also require appropriate pri
 
 UCSB should adopt a more proactive approach to bicycle security and transportation accessibility by shifting from a reliance on individual preventative measures towards coordinated institutional investment. We recommend that UCSB Transportation and Parking Services, in collaboration with Associated Students, the A.S. Bike Shop, and the UCSB police department, evaluate the feasibility of establishing a university-supported bicycle rental system, while prioritizing improvements to existing bicycle parking and surveillance infrastructure.
 
-:::info[ ]
+:::info[ㅤ]
 Initial efforts should focus on identifying high-risk parking locations, assessing current infrastructure, establishing funding opportunities, and developing a limited bicycle rental pilot program within the next six months. Following that, the university should evaluate student participation, bicycle return rates, operating costs, reported theft incidents, and student perceptions of security to determine the feasibility of expansion in the next year.
 :::
 
