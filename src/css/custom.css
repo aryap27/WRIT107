@@ -219,7 +219,6 @@ html {
 }
 
 
-
 .byline {
   display: flex;
   flex-wrap: wrap;
@@ -306,7 +305,7 @@ html {
 .markdown p:has(img) + p:has(> strong:first-child) {
   display: block;
   width: 85%;
-  max-width: 650px;
+  max-width: 750px;
   margin: 0 auto 2rem !important;
   text-align: left;
   font-family: var(--paper-sans);
