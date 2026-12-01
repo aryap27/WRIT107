@@ -161,6 +161,9 @@ Emergency loans would be *complimentary*, immediate vehicle loans for students w
 In order to maximize student usage, program administration would be integrated with the university's existing student identification and **Business Activity Report and Charging (BARC)** account system to facilitate student verification, documentation of equipment, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and **SSO authentication systems via Duo Mobile** could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, **functioning as an accountability mechanism rather than a financial prerequisite for participation.** This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
 :::
 
+![fleet](/img/fleet.jpg)
+<p><strong>Image:</strong> A fleet of mutliple colorful bicycles </p>
+
 The bicycle fleet could be established through a combination of university purchases, student donations, and bicycles recovered through legally authorized procedures. As mentioned in *Section 3.3*, abandoned bicycles *may* represent a potential resource for fleet development, particularly where their removal would also *restore capacity within existing parking facilities*. **However, abandoned bicycles cannot automatically be considered available resources.** The university would need to establish procedures for ownership verification, recovery, and disposition before incorporating eligible bicycles into the fleet.
 
 :::info[Aquasition of Abandonned bicycles]
@@ -179,8 +182,6 @@ In contrast, UCSB’s previous bicycle-sharing program, HOPR, operated through a
 
 The proposed UCSB program would incorporate elements of both models while addressing their respective limitations. CAT Wheels provides a precedent for complementary short-term bicycle access through centralized, university-managed procedures, while HOPR’s financial limitations inform the program's funding and operational structure. Instead of relying exclusively on rental revenue or sponsorship, the program would prioritize university-supported transportation accessibility, with funding allocated towards fleet acquisition, maintenance, and other operational expenses. Complimentary short-term rentals would accommodate immediate disruptions, while potential nominal fees could contribute towards operational costs without making financial participation a prerequisite for emergency transportation, while maintaining realistic operating expectations. A university-supported model would provide greater flexibility in prioritizing student accessibility, although its long-term viability would remain contingent upon sustained institutional funding, effective fleet management, and evaluation of the program's demand.
 
-![fleet](/img/fleet.jpg)
-<p><strong>Image:</strong> Mutliple colorful bicycles </p>
 
 ### 4.4 Program Implementation and Operations {#implementation}
 
