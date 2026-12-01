@@ -3,7 +3,7 @@
 const config = {
   title: 'UCSB Bicycle Theft White Paper',
   tagline: 'Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara',
-  favicon: 'img/zombie.svg',
+  favicon: 'img/bicycle_icon.svg',
 
   future: {},
 
@@ -41,7 +41,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/zombie.svg',
+      image: 'img/bicycle_icon.svg',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
@@ -50,7 +50,7 @@ const config = {
         title: '107T White Paper Series',
         logo: {
           alt: 'IV Solutions mark',
-          src: 'img/zombie.svg',
+          src: 'img/bicycle_icon.svg',
         },
         items: [
           {
