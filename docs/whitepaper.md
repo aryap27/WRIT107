@@ -198,7 +198,9 @@ Convenient pickup and return locations would be necessary to ensure that tempora
 
 Fleet maintenance would require standardized inspection and refurbishment procedures. Each bicycle should undergo an assessment before being issued, while routine servicing and repair procedures would be implemented to ensure the equipment remains functional and safe for student use. Secure storage would also be necessary to protect the program’s bicycles when they are not in circulation, as well as to better accommodate maintenance equipment.
 
+:::info[Funding]
 Potential funding sources may include institutional allocations, sustainability grants, and partnerships with UCSB transportation or student organizations. Programs such as the Green Initiative Fund and Coastal Fund may warrant consideration; however, grants from such organizations are subject to their eligibility requirements and availability of funding resources. The program should not depend on certain sponsorship or student rental revenue as its sole source of financial support, and an operating budget should account for the various costs that the program will face.
+:::
 
 ### 4.5 Improvements to Existing Bicycle Parking Infrastructure {#parking}
 
