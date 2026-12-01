@@ -164,7 +164,7 @@ Emergency loans would be *complimentary*, immediate vehicle loans for students w
 Survey results reinforce the value of this checkout model, especially among students who do not currently own a personal bicycle. When analyzed cross 42 analyzed responses, and segmented by current bike ownership, 52% of students without a personal bicycle rated themselves likely or very likely (4–5 on a 5-point scale) to use a university-operated short-term bike checkout system tied to their PERM/BARC account, compared to 24% of current bike owners.
 :::
 
-![like](/img/likihood.jpg)
+![like](/img/likelihood.jpg)
 <p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 
