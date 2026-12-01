@@ -27,18 +27,18 @@ Addressing these limitations requires an institutional approach that considers t
 - **50.0%** of respondents who do not currently own a personal bicycle (10 of 20) report they are likely or very likely to use a university-operated short-term bike checkout system.
 :::
 ![bicycles](/img/blue_bicycles.jpg)
-<p><strong>Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper</p>
+<p><strong>Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper.</p>
 
-
+ 
 ## 2.0 Introduction: Overview and Context {#introduction}
 
 Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [1], [13].
 
 ![The Varsity Bike Shop in 1997](/img/Old_Biking.jpg)
-<p><strong>Image:</strong> The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus</p>
+<p><strong>Image:</strong> The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus. </p>
 
 
-The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depends not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
+The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depend not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
 
 :::info[Prevalence of Theft]
 Despite decades of investment in bicycle infrastructure, bicycle theft remains a persistent concern within the UCSB community. The same *Daily Nexus* article reports that 659 bicycle thefts occurred during the 1963–64 academic year, demonstrating the longstanding challenge of theft that exists at the university [1]. The continued prevalence of theft raises questions regarding the adequacy of existing preventive measures and the university's capacity to maintain reliable transportation access. Addressing these concerns requires consideration of both the physical security of bicycles and the financial and logistical barriers students encounter when their transportation becomes unavailable.
@@ -62,7 +62,7 @@ The consequences of bicycle theft and transportation disruptions introduce addit
 Research has established associations between transportation and mental health outcomes. In a systematic review published in [*Travel Behaviour and Society*](https://www.sciencedirect.com/science/article/pii/S2214367X22000151?via%3Dihub), Jiakun Liu, Dick Ettema, and Marco Helbich examined 45 studies investigating relationships between commuting, subjective well-being, and mental health [4]. Their findings indicated that commuting characteristics and experiences, including duration of travel and mode of transportation, were associated with various aspects of an individual's overall psychological well-being [4]. Although the review did not specifically examine bicycle theft, it establishes the broader significance of transportation experiences to individual well-being.
 
 ![Student Distress](/img/studentdistress.jpg)
-<p><strong>Image:</strong> Distressed student graphic</p>
+<p><strong>Image:</strong> Distressed student graphic.</p>
 
 For students who rely on bicycles to travel between campus and Isla Vista, bicycle theft may similarly disrupt established routines and introduce uncertainty into everyday transportation. Limited access to alternatives may require students to allocate additional time to commuting, reconsider schedules, or depend on transportation options that are less convenient or affordable. These disruptions may be particularly difficult for students with limited flexibility in their commitments.
 
@@ -141,7 +141,7 @@ A university-supported bicycle rental program would provide students with access
 
 **The program would offer several flexible loan periods to accommodate different transportation needs:**
 
-<p><strong>Table 3.</strong> Proposed UCSB short-term bicycle checkout loan types, intended uses, and cost structure.</p>
+<p><strong>Table 3.</strong> Proposed UCSB short-term bicycle checkout loan types, intended uses, and cost structure. </p>
 
 | Loan Type | Intended Use | Proposed Cost |
 | :--- | :--- | :--- |
@@ -185,6 +185,16 @@ Fleet maintenance would require standardized inspection and refurbishment proced
 Potential funding sources may include institutional allocations, sustainability grants, and partnerships with UCSB transportation or student organizations. Programs such as the Green Initiative Fund and Coastal Fund may warrant consideration; however, grants from such organizations are subject to their eligibility requirements and availability of funding resources. The program should not depend on certain sponsorship or student rental revenue as its sole source of financial support, and an operating budget should account for the various costs that the program will face.
 
 ### 4.5 Improvements to Existing Bicycle Parking Infrastructure {#parking}
+
+While a rental program would prove an alternative for when students cannot access their own bikes, improving existing bicycle parking would help address the conditions that make bicycles vulnerable to theft. The availability of designated parking spaces does not necessarily ensure adequate security, particularly in areas where rack design, capacity, or placement limits students’ ability to secure their bicycles effectively. 
+
+UC Davis’s Rack ‘Em Up [10] initiative provides a relevant example of effective institutional investment in bicycle parking infrastructure. The university’s earlier rack designs primarily supported only bicycle wheels, offering limited stability and leaving the remaining frames susceptible to theft. However, subsequent designs have evolved to better secure both the frame and wheels simultaneously, and more recent installations have been innovated to accommodate higher parking densities through staggered positioning and protective materials to reduce contact between bicycles. These improvements also allow individual racks to be replaced when damaged without requiring the replacement of an entire parking installation. [10]
+
+Similarly, in 2021, the city of Cupertino installed Bikeep bicycle racks with integrated locking mechanisms outside its public library []. These racks used a steel locking arm that secured both the bicycle frame and the front wheel, which users can operate through a mobile app. Implementing similar infrastructure at UCSB could reduce student dependency on less secure equipment while producing an additional parking option for students who cannot afford a lock. UCSB could adopt a combination of improved conventional racks and integrated lock bicycle parking stations in select areas of high demand.
+
+Increasing rack capacity in high-demand locations could reduce overcrowding and provide students with greater flexibility in selecting secure parking. Racks can be designed to better accommodate effective locking mechanisms, particularly those that allow students to secure both the bicycle frame and wheels. Replacing racks that provide inadequate locking opportunities would improve the functionality of existing facilities without requiring the construction of entirely new parking spaces.
+
+Instead of improving all campus facilities simultaneously, improvements can be made to prioritize locations where parking demand is high, existing racks are insufficient, or recurring theft has been identified. A more targeted approach would allow the university to allocate resources towards locations where improvements may provide the greatest benefit, and hence the assessment to determine these locations of interest should consider a wide range of student feedback such as reported theft incidents, rack utilization and efficiency, traffic, as well as current capacity.
 
 ### 4.6 Expansion of Bicycle Parking Surveillance {#surveillance}
 In addition to physical improvements of bicycle racks, the university should evaluate the expansion of surveillance near bicycle parking and select pedestrian pathways. Existing camera coverage should be assessed alongside reported theft incidents and parking demand to identify locations where additional monitoring may be beneficial. Surveillance placement should prioritize areas where recurring incidents, limited visibility, or insufficient existing coverage may present identifiable security concerns.
