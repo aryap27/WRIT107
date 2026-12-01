@@ -27,14 +27,14 @@ Addressing these limitations requires an institutional approach that considers t
 - **50.0%** of respondents who do not currently own a personal bicycle (10 of 20) report they are likely or very likely to use a university-operated short-term bike checkout system.
 :::
 ![bicycles](/img/blue_bicycles.jpg)
-*Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper*
+*Image:* Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper
 
 ## 2.0 Introduction: Overview and Context {#introduction}
 
-Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [1], [13].
+Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [cite:1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [cite: 1], [cite: 13].
 
 ![The Varsity Bike Shop in 1997](/img/Old_Biking.jpg)
-*The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus*
+*Image:* The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus 
 
 The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depends not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
 
@@ -58,6 +58,7 @@ The consequences of bicycle theft and transportation disruptions introduce addit
 Research has established associations between transportation and mental health outcomes. In a systematic review published in [*Travel Behaviour and Society*](https://www.sciencedirect.com/science/article/pii/S2214367X22000151?via%3Dihub), Jiakun Liu, Dick Ettema, and Marco Helbich examined 45 studies investigating relationships between commuting, subjective well-being, and mental health [4]. Their findings indicated that commuting characteristics and experiences, including duration of travel and mode of transportation, were associated with various aspects of an individual's overall psychological well-being [4]. Although the review did not specifically examine bicycle theft, it establishes the broader significance of transportation experiences to individual well-being.
 
 ![Student Distress](/img/studentdistress.jpg)
+*Image:* Distressed student graphic
 
 For students who rely on bicycles to travel between campus and Isla Vista, bicycle theft may similarly disrupt established routines and introduce uncertainty into everyday transportation. Limited access to alternatives may require students to allocate additional time to commuting, reconsider schedules, or depend on transportation options that are less convenient or affordable. These disruptions may be particularly difficult for students with limited flexibility in their commitments.
 
@@ -134,7 +135,7 @@ Addressing systemic theft, vulnerabilities in security, and access to transporta
 
 A university-supported bicycle rental program would provide students with access to temporary transportation without requiring immediate bicycle ownership or replacement following theft or mechanical failures. Unlike conventional rental services that primarily operate through commercial transactions, the proposed program would prioritize transportation accessibility and student needs through institutional support.
 
-The program would offer several flexible loan periods to accommodate different transportation needs:
+**The program would offer several flexible loan periods to accommodate different transportation needs:**
 
 <p><strong>Table 3.</strong> Proposed UCSB short-term bicycle checkout loan types, intended uses, and cost structure.</p>
 
@@ -146,11 +147,13 @@ The program would offer several flexible loan periods to accommodate different t
 
 Emergency loans would be complimentary, immediate vehicle loans for students who do not have access to their personal bicycle and would remain accessible without upfront payment to ensure financial constraints do not prevent students from obtaining access to temporary transportation. Longer, extended rental periods may accommodate students awaiting bicycle repairs or experiencing prolonged transportation disruptions. A nominal rental fee may be considered for extended use to offset operational and maintenance expenses, with pricing subject to an assessment of program costs and student accessibility. Rental policies should distinguish emergency transportation needs from prolonged or short-term use to ensure that limited availability remains responsive to immediate student transportation needs.
 
-In order to maximize student usage, program administration would be integrated with the university's existing student identification and **Business Activity Report and Charging (BARC)** account system to facilitate student verification, documentation of equipment, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and **SSO authentication systems via Duo Mobile** could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, functioning as an accountability mechanism rather than a financial prerequisite for participation. This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
+:::info[BARC and University Identification]
+In order to maximize student usage, program administration would be integrated with the university's existing student identification and *Business Activity Report and Charging (BARC)* account system to facilitate student verification, documentation of equipment, and ensure accountability. Students would be able to access the program through a centralized reservation and checkout system linked to their existing UCSB PERM numbers and access cards. Campus identification and *SSO authentication systems via Duo Mobile* could be used to further verify student identity and manage deadlines. BARC account billing would be reserved exclusively for overdue, unreturned, or severely damaged equipment, functioning as an accountability mechanism rather than a financial prerequisite for participation. This structure would preserve the accessibility of emergency transportation while establishing clear procedures for managing the program's resources.
+:::
 
 The bicycle fleet could be established through a combination of university purchases, student donations, and bicycles recovered through legally authorized procedures. As mentioned in *Section 3.3*, abandoned bicycles may represent a potential resource for fleet development, particularly where their removal would also restore capacity within existing parking facilities. However, abandoned bicycles cannot automatically be considered available resources. The university would need to establish procedures for ownership verification, recovery, and disposition before incorporating eligible bicycles into the fleet.
 
-:::
+:::info[Aquasition of Abandonned bicycles]
 All bicycles entering the fleet would require standardized inspection and refurbishment to ensure safety and functionality. Repairs, replacement components, secure locking equipment, and routine maintenance would need to be incorporated into program operations. The use of refurbished bicycles could reduce acquisition costs, although overall financial feasibility would depend on the condition of recovered bicycles and the resources required to maintain them.
 :::
 
