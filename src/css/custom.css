@@ -305,7 +305,7 @@ html {
 .markdown p:has(img) + p:has(> em:only-child),
 .markdown p:has(img) + p:has(> strong:first-child) {
   display: block;
-  width: 75%;
+  width: 85%;
   max-width: 650px;
   margin: 0 auto 2rem !important;
   text-align: left;
