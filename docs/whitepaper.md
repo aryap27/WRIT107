@@ -27,14 +27,14 @@ Addressing these limitations requires an institutional approach that considers t
 - **50.0%** of respondents who do not currently own a personal bicycle (10 of 20) report they are likely or very likely to use a university-operated short-term bike checkout system.
 :::
 ![bicycles](/img/blue_bicycles.jpg)
-*Image:* Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper
+**Image:** Bike Stack Mini by Taliah Lempert, 2021. Screenprint in Majorelle blue on Stonehenge White paper
 
 ## 2.0 Introduction: Overview and Context {#introduction}
 
 Bicycles have remained an integral component of transportation at UCSB for over six decades. Their prominence increased considerably during the 1960s as university enrollment expanded and campus facilities developed, making walking between academic buildings increasingly inconvenient. According to the *Daily Nexus* article, [*Bikes: Gauchos' Ride or Die*](https://dailynexus.com/2016-08-25/bikes-gauchos-ride-or-die/) [cite:1], the expansion of bicycle use subsequently contributed to the development of bicycle infrastructure, including dedicated pathways, underpasses, and roundabouts. These investments established much of the bicycle network that continues to support the student population today. UCSB has since developed approximately seven miles of dedicated bicycle paths and more than 20,000 bicycle parking spaces, earning a designation of a "Gold Level" Bicycle Friendly University by the League of American Bicyclists [cite: 1], [cite: 13].
 
 ![The Varsity Bike Shop in 1997](/img/Old_Biking.jpg)
-*Image:* The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus 
+**Image:** The Varsity Bike Shop in 1997 via La Cumbre archives obtained through Daily Nexus 
 
 The university's proximity to Isla Vista, where a substantial portion of the undergraduate class resides, further reinforces the dependence on bikes. Bicycles provide an efficient means of transportation between student housing, academic buildings, employment, and other university resources while reducing dependence on motorized transportation and its associated costs. Consequently, the accessibility and reliability of campus transportation depends not only on the availability of bicycle infrastructure but also on the security of privately owned bicycles and the availability of alternatives when personal transportation becomes inaccessible.
 
@@ -58,7 +58,7 @@ The consequences of bicycle theft and transportation disruptions introduce addit
 Research has established associations between transportation and mental health outcomes. In a systematic review published in [*Travel Behaviour and Society*](https://www.sciencedirect.com/science/article/pii/S2214367X22000151?via%3Dihub), Jiakun Liu, Dick Ettema, and Marco Helbich examined 45 studies investigating relationships between commuting, subjective well-being, and mental health [4]. Their findings indicated that commuting characteristics and experiences, including duration of travel and mode of transportation, were associated with various aspects of an individual's overall psychological well-being [4]. Although the review did not specifically examine bicycle theft, it establishes the broader significance of transportation experiences to individual well-being.
 
 ![Student Distress](/img/studentdistress.jpg)
-*Image:* Distressed student graphic
+**Image:** Distressed student graphic
 
 For students who rely on bicycles to travel between campus and Isla Vista, bicycle theft may similarly disrupt established routines and introduce uncertainty into everyday transportation. Limited access to alternatives may require students to allocate additional time to commuting, reconsider schedules, or depend on transportation options that are less convenient or affordable. These disruptions may be particularly difficult for students with limited flexibility in their commitments.
 
