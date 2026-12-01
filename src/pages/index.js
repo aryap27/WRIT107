@@ -50,11 +50,10 @@ const explorerTabs = [
     title: 'Targeted Parking Infrastructure Modernization',
     subtitle: 'Section 4.5 • High-Density & Frame-Securing Racks',
     summary:
-      'Upgrading overcrowded residence hall and academic bike lots directly addresses physical theft vulnerabilities and student-identified parking bottlenecks.',
+      'Upgrading overcrowded residence hall and academic bike lots directly addresses physical theft vulnerabilities and student-identified parking challenges.',
     points: [
-      '46.2% of surveyed students (n = 39) prioritized higher rack density to cut peak-hour overcrowding.',
-      '35.9% favored redesigned racks with integrated locking bars that secure both frame and wheels with a U-lock.',
-      '23.1% supported enclosed, badge-access bike cages at hubs like the Library and Isla Vista transition points, paired with better nighttime lighting (20.5%).',
+      '46.2% of surveyed students prioritized higher rack density to reduce overcrowding.',
+      '35.9% favored redesigning racks with integrated locking bars or bars that secure both frame and wheels more effectively',
     ],
     href: `${PAPER_URL}#parking`,
     cta: 'View Infrastructure Plan →',
@@ -65,14 +64,14 @@ const explorerTabs = [
     title: 'Privacy-Oriented Surveillance near Bicycle Racks',
     subtitle: 'Section 4.6',
     summary:
-      'Two-thirds of surveyed students (65.1%) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy rules.',
+      'Approximately two-thirds of surveyed students (65.1%) support visible surveillance cameras overlooking major bike racks when paired with transparent privacy policies.',
     points: [
       'Targeted placement focused strictly around public bike racks and higher-risk locations',
       'Clear policies and restricted UCPD access related only to formal theft or safety investigations.',
       'Closely paired with a more efficient theft reporting system so UCSB can determine locations of recurring theft accurately.',
     ],
     href: `${PAPER_URL}#surveillance`,
-    cta: 'Read Governance Framework →',
+    cta: 'Read Surveillance Framework →',
   },
 ];
 
@@ -87,7 +86,7 @@ const highlights = [
   },
   {
     num: '02.',
-    title: 'Short-Term Checkout Demand Split',
+    title: 'Short-Term Checkout Demand',
     description:
       'Cross-tabulation showing 50.0% of students without a personal bike are likely to use a PERM/BARC checkout system, versus 23.8% of current owners.',
     tags: ['PERM / BARC', 'Accessibility', '2'],
@@ -103,7 +102,7 @@ const highlights = [
   },
   {
     num: '04.',
-    title: 'Surveillance Support & Roadmap',
+    title: 'Surveillance Support',
     description:
       '5-point Likert distribution of support for surveillance (mean 3.86/5.0)',
     tags: ['65.1% Support', 'Clear Policy Regarding Privacy', '4'],
