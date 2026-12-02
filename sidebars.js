@@ -121,7 +121,7 @@ const sidebars = {
         {
           type: 'link',
           label: '6.1 Survey Methodology',
-          href: `${PAPER}#survey-methodology`,
+          href: `${PAPER}#survey_methodology`,
         },
       ],
     },
