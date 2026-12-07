@@ -139,7 +139,7 @@ export default function Home() {
                 Read the Full White Paper →
               </Link>
               <Link to={`${PAPER_URL}#survey_methodology`} className={styles.secondaryBtn}>
-                View Survey Data
+                View Survey Methodology
               </Link>
             </div>
 
