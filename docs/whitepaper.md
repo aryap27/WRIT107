@@ -50,8 +50,11 @@ Despite decades of investment in bicycle infrastructure, bicycle theft remains a
 
 Bicycle theft is a persistent concern within the transportation setting, where the high concentration of bicycles throughout campus and Isla Vista creates substantial demand for secure parking as well as opportunities for compromising the reliability of campus transportation. However, the availability of designated bicycle racks does not necessarily ensure adequate protection against theft. According to the [Santa Barbara County Crime Statistics](https://www.gnsguard.com/santa-barbara-county-crime-statistics/) [2], the UCSB Police Department recorded 167 reported bicycle thefts out of 239 larceny offenses in 2025, representing approximately **70% of the total larceny offenses** during this period. The disproportionate representation of bicycle theft within larceny statistics demonstrates the significance of bicycle security as an institutional concern.
 
-![theft](/img/theftdata.png)
-<p> <strong> Figure 1.</strong> Bicycle theft and tampering prevalence among surveyed UCSB students (n = 42) and reported incident locations among affected students (n = 12, multi-select). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+![theft1](/img/biketheft.png)
+<p> <strong> Figure 1.</strong> Bicycle theft and tampering prevalence among surveyed UCSB students (n = 42). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+
+![theft2](/img/theftdata.png)
+<p> <strong> Figure 2.</strong> Reported incident locations of bicycle theft among affected UCSB students (n = 12, multi-select). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 :::info[Student Experiences]
 Student experiences further illustrate the extent of this issue. A survey conducted for this proposal recorded 42 responses, of which 12 respondents reported experiencing bicycle theft or tampering at UCSB or in IV. These incidents involved the theft of entire bicycles and individual components and occurred across campus residence hall racks, popular campus parking facilities, public racks, and private residential properties. Although the survey's limited sample prevents generalizing the prevalence of bicycle theft across the broader student population, its responses provide insight into the consequences of theft for individual transportation and demonstrate the direct relevance of bicycle theft to surveyed students and the range of environments in which it occurs.
@@ -165,7 +168,7 @@ Survey results reinforce the value of this checkout model, especially among stud
 :::
 
 ![like](/img/likelihood.jpg)
-<p> <strong> Figure 2.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+<p> <strong> Figure 3.</strong> Student likelihood of using a university-operated short-term bicycle checkout system tied to PERM/BARC accounts, comparing students without a personal bicycle and current personal bike owners. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 
 :::info[BARC and University Identification]
@@ -222,7 +225,7 @@ Our student survey reinforces these priorities. Among the 42 total survey respon
 :::
 
 ![phys](/img/physical.png)
-<p><strong>Figure 3.</strong> Student-selected physical interventions most likely to improve bicycle parking confidence on campus and in Isla Vista. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+<p><strong>Figure 4.</strong> Student-selected physical interventions most likely to improve bicycle parking confidence on campus and in Isla Vista. Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 [UC Davis’s Rack ‘Em Up](https://www.ucdavis.edu/magazine/rack-em-up) [10] initiative provides a relevant example of effective institutional investment in bicycle parking infrastructure. The university’s earlier rack designs primarily supported only bicycle wheels, offering limited stability and leaving the remaining frames susceptible to theft. However, subsequent designs have evolved to better secure both the frame and wheels simultaneously, and more recent installations have been innovated to accommodate higher parking densities through staggered positioning and protective materials to reduce contact between bicycles. These improvements also allow **individual racks to be replaced when damaged without requiring the replacement of an entire parking installation**, potentially reducing the cost of maintenance and replacement. [10]
 
@@ -240,7 +243,7 @@ Instead of improving all campus facilities simultaneously, improvements can be m
 In addition to physical improvements of bicycle racks, the university should evaluate the expansion of surveillance near bicycle parking and select pedestrian pathways. In our student survey regarding campus safety and infrastructure, approximately **two-thirds of the total respondents** (66.7%) indicated support for installing visible surveillance cameras around bike racks (28 in favor, 8 neutral, and 6 opposed). Existing camera coverage should be assessed alongside reported theft incidents and parking demand to identify locations where additional monitoring may be beneficial. Surveillance placement should prioritize areas where recurring incidents, limited visibility, or insufficient existing coverage may present identifiable security concerns.
 
 ![s_figure](/img/surveillance_figure.jpg)
-<p><strong>Figure 4.</strong> Student support for installing visible surveillance cameras at campus bike racks among surveyed UCSB students (n = 42 total responses), segmented by personal bicycle ownership (n = 20 without a personal bike; n = 21 current bike owners). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
+<p><strong>Figure 5.</strong> Student support for installing visible surveillance cameras at campus bike racks among surveyed UCSB students (n = 42 total responses), segmented by personal bicycle ownership (n = 20 without a personal bike; n = 21 current bike owners). Source: IV Solutions UCSB Bicycle Safety, Theft Prevention, and Transportation Survey.</p>
 
 Surveillance may provide a deterrent by increasing the perceived likelihood of detection and may support investigations when incidents occur. However, its effectiveness depends on the placement, transparency, and monitoring practices alongside other preventive measures taken to combat bicycle theft. Cameras positioned without consideration of the layout or visibility may provide limited benefits, particularly when bicycles are obstructed or outside monitored areas. Locations surrounding the UCSB Lagoon, residential halls, and select areas in Isla Vista may warrant consideration for additional surveillance to prevent crime and contribute to the safety of students.
 
