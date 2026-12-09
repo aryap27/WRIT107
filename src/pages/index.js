@@ -8,7 +8,7 @@ const PAPER_URL = '/paper/whitepaper';
 
 const stats = [
   {value: '~70%', label: 'of 2025 UCSB larcenies were bike thefts'},
-  {value: '28.5%', label: 'of surveyed students experienced bike theft or tampering'},
+  {value: '28.6%', label: 'of surveyed students experienced bike theft or tampering'},
   {value: '66.7%', label: 'support visible surveillance cameras at major bike racks'},
   {value: '52.1%', label: 'of non-bike owners are likely to use a UCSB short-term bicycle rental'},
 ];
